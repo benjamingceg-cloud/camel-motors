@@ -1,0 +1,10 @@
+CAMEL-UPDATE 1
+version=76
+file=Camel_motors_v76.exe
+size=7000064
+blake2b=76d44b39413bcba51fdea32ef0ef44e60b72598b9a2e8e34cdd8560e98127c43c0a9a5cb9343bd06d5fdd662bbde7b19ad024457f8c76c0d05996ee176b3f6e8
+notes=Tableau de bord live : jauges (décrochables), dyno sur route, chronos 0-100 / 80-120
+notes=Véhicule du fichier : marque, modèle, code moteur, ch et Nm d'origine
+notes=Mise à jour automatique depuis GitHub (signée)
+notes=Outils > Signaler un problème (WhatsApp, e-mail ou GitHub)
+sig=71e19a94e51311add4c5048e929d79668e4d8dafd007a6e0e602cb93f37eedef69b4ee637774b600f675eb076234d027ad8481390b9420719c0801c9e464c40d
