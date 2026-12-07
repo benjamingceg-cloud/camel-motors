@@ -1,9 +1,9 @@
 CAMEL-UPDATE 1
-version=77
-file=Camel_motors_v77.exe
-size=7004672
-blake2b=4f8a9f80f93581049c939fcd7eee4e7e1f764da8bd3ced59f47712bceb507adc673d61b404cdd7169fb0e722ce8ace534c54533ae10fb94886561385838c173c
-notes=Live Tracing : bouton Aide (i) - quel câble prendre : EDC15 = KKL, EDC16 = J2534 (PCM Tool)
-notes=Le câble conseillé est mis en avant selon le calculateur du fichier ouvert
-notes=Contrôle général et petites corrections
-sig=83668830bf8abb9a6b1a095ca1bfb59523a0678962ddceb4a789df56a6d8d2314d74ec0e4aac0b91fccceb7bb190af2f8a5faefcb92348b594467a04e1ee040f
+version=78
+file=Camel_motors_v78.exe
+size=7012352
+blake2b=14a7370f32b54236094120ae149e4a90fbbcba9ffeb33a48da71a4ef767aae543e6aa435a535a31aa60885abf3735cf92b74c0e6f287f616e8ed08400835ae02
+notes=Vue 3D : zoom avec la molette de la souris
+notes=Vue 3D : survol d'un point = sa valeur ; clic = sélection ; glisser le point vers le haut / bas = modifier la valeur
+notes=Outils > Live Tracing Map : au survol, choix EDC15 (KKL) ou EDC16 (J2534) ; EDC17 et ME7 logger en préparation
+sig=6fc3d3348c94d5865b2a2316ca728e014529bfa46d85c6f6b0993018e2fd69875da9becdb000499848b1b8579f4bc8336f395958464935da935765004a087806
