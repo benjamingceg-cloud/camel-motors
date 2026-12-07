@@ -1,9 +1,8 @@
 CAMEL-UPDATE 1
-version=81
-file=Camel_motors_v81.exe
-size=7230464
-blake2b=ca18d4022accb613a83f993b42c007e953a33294fcc08a89bbe294099c4e85f346567d181646a14c4265ba2cc95b95b145b5bea0ae44cbf9196f524022a5a544
-notes=Live Tracing classé par marque : VAG (EDC15, EDC16) et BMW (EDC15, EDC16), avec le bon câble indiqué (KKL ou PCM Tool)
-notes=Dans le panneau Live : choix Marque puis Calculateur, le câble suit tout seul
-notes=BMW EDC16 (PCM Tool) en test ; BMW EDC15 (KKL) en préparation
-sig=e5bfaf2d80752aec0f13484a7996786e3718ee30056e3c854ea62d3c7fe16a9985f3e39b5e7172b0f9119b77574608a059d4ce2bb52f19db2d36861377344402
+version=82
+file=Camel_motors_v82.exe
+size=7230976
+blake2b=052cdcf90c8e682dab446395f71db6d369c0df3336ab020995d64169a13a5ffc0033e3caa522abc058f5dc3cd8575470f291387f4bd582e1f29121046a129d15
+notes=Live Tracing : nouvelle entrée VAG « EDC15 VM » (1.9 TDI pompe VE) avec le câble KKL, en test
+notes=Live Tracing classé par marque : VAG et BMW, le bon câble s'affiche tout seul
+sig=18c5a3f6dbce060e373bcebec088b9d66c7bbf61b1b6a90cca7ad860fb507416b8c09c1d3bc29918f2065ae914c56825dead03ef26eeb619a552c15e185faa0e
