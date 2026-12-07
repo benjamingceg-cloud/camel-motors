@@ -1,9 +1,10 @@
 CAMEL-UPDATE 1
-version=78
-file=Camel_motors_v78.exe
-size=7012352
-blake2b=14a7370f32b54236094120ae149e4a90fbbcba9ffeb33a48da71a4ef767aae543e6aa435a535a31aa60885abf3735cf92b74c0e6f287f616e8ed08400835ae02
-notes=Vue 3D : zoom avec la molette de la souris
-notes=Vue 3D : survol d'un point = sa valeur ; clic = sélection ; glisser le point vers le haut / bas = modifier la valeur
-notes=Outils > Live Tracing Map : au survol, choix EDC15 (KKL) ou EDC16 (J2534) ; EDC17 et ME7 logger en préparation
-sig=6fc3d3348c94d5865b2a2316ca728e014529bfa46d85c6f6b0993018e2fd69875da9becdb000499848b1b8579f4bc8336f395958464935da935765004a087806
+version=79
+file=Camel_motors_v79.exe
+size=7025152
+blake2b=f8215907c64a8d0560962feb93e7615c588bdbed014eedb3708ca90d53a831eca01d8b3b9add0fb2e92e429b99f6b87262e22bf6ecd3898ee928b3c55b2d8d3c
+notes=Shift light dans le tableau de bord live : régimes et luminosité réglables, bouton pour l'éteindre
+notes=Alarmes en live : régime, turbo, surpression, températures (bandeau rouge + bip)
+notes=Analyse automatique du log : turbo, fumée (lambda), débit d'air, rail, avec la carte à vérifier
+notes=Petite note « Nouveautés » à chaque nouvelle version
+sig=61b1b992daf556a53755068c2fd522aa494b9e9937c4fc432290d8a6db19c578780ca150180a09e0ebc6a1ec31ba566b6541c4d279e1e18ea057e32e3bfaa102
