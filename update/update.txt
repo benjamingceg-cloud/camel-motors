@@ -1,8 +1,8 @@
 CAMEL-UPDATE 1
-version=85
-file=Camel_motors_v85.exe
-size=7241728
-blake2b=e22052fe6a91f0640b6974da235bb7c973f45ad48baee504d2f36a1b5102bbea35fa1cf7a0c3d6f26625e41cef09474e38934ac00b110a9d8e2f2eb681038b5b
-notes=Live Tracing EDC17 avec le PCM Tool (test) : VW (blocs VW, sinon OBD standard pour les MQB) et BMW (N47 / N57)
-notes=Calculateur VAG : EDC15, VM, EDC16, EDC17, MED9 ; BMW : EDC15, EDC16, EDC17
-sig=12d3203dc5e111d37f296d6005e7609f048b957244530bc715526c410c3a0354ba696113b41cc85ef6667d32155a084c0d0b68214114253fa2e934fc2d838a0c
+version=86
+file=Camel_motors_v86.exe
+size=6755328
+blake2b=6841cf5e84990ecf8435c2f881cf3dc10f17f27fe15db48218f0fd8523a0834a447a063afe1e266c8735e8afdece1d8f0a590f4b8170ebc7c28ef18be7b87bfa
+notes=Camel démarre maintenant aussi sous Windows 7 (plus besoin des DLL api-ms-win-crt)
+notes=Mises à jour automatiques compatibles Windows 7 (TLS 1.2)
+sig=e87092123f71d28ca954069c78c9d1160c9bbdb8380cf21f742cbc2aecee7eb9d0571fdbcfd4d97cc199bdbab8e1b297c5dd7ced7ea7aaa71e3f2b91f125b103
