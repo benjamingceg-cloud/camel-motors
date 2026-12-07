@@ -1,9 +1,8 @@
 CAMEL-UPDATE 1
-version=83
-file=Camel_motors_v83.exe
-size=7237632
-blake2b=77e2136305f4671816a3c099aa18c8b0e366910bf9f9caac1d96e4c462a00efc215ba530710b53752f239a3336b6d72ec48d4ad6387806112d77dc648c78fcc0
-notes=À l'import, comparaison avec l'ori du même SW de ta base : vert = d'origine, orange = modifiée à l'import, rouge = modifiée dans Camel
-notes=Bandeau « Fichier d'origine » ou « Pas d'origine : X cartes modifiées »
-notes=Clic droit sur une carte : Dégradé (4 coins), Exporter / Importer la carte en CSV (Excel)
-sig=7da704dde5bc7248202cebdf8ad570bdd005b6c4190621ed6a7bb983c9a6dee6af8741400dda28b3ce093c6fffa7f50c8edf42eadce1f50d0344b01452ed0604
+version=84
+file=Camel_motors_v84.exe
+size=7239680
+blake2b=03f6d42d6c7faa692a0ae6750b9b490288bbe30864640a400d49990dfd4277f801e6a2659cedb114524ad7efeb8691b3b4259bb48c9cd08dd448d0045acf8e41
+notes=Live Tracing : nouvelle entrée VAG « MED9 » (2.0 TFSI / TSI) avec le PCM Tool, en test
+notes=Blocs MED9 nommés : turbo (115), air et avance (003), retrait d'avance (020), lambda (031), pression essence (103)
+sig=2c0fbadc1c7231837b6528879ab3d7c11b85373b2c40abd5cd7304207442106e0cb26ae219e015025fdf81b8604fe8f0e17812559f238f8813622e94c9d3a200
