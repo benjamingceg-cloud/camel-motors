@@ -1,8 +1,9 @@
 CAMEL-UPDATE 1
-version=82
-file=Camel_motors_v82.exe
-size=7230976
-blake2b=052cdcf90c8e682dab446395f71db6d369c0df3336ab020995d64169a13a5ffc0033e3caa522abc058f5dc3cd8575470f291387f4bd582e1f29121046a129d15
-notes=Live Tracing : nouvelle entrée VAG « EDC15 VM » (1.9 TDI pompe VE) avec le câble KKL, en test
-notes=Live Tracing classé par marque : VAG et BMW, le bon câble s'affiche tout seul
-sig=18c5a3f6dbce060e373bcebec088b9d66c7bbf61b1b6a90cca7ad860fb507416b8c09c1d3bc29918f2065ae914c56825dead03ef26eeb619a552c15e185faa0e
+version=83
+file=Camel_motors_v83.exe
+size=7237632
+blake2b=77e2136305f4671816a3c099aa18c8b0e366910bf9f9caac1d96e4c462a00efc215ba530710b53752f239a3336b6d72ec48d4ad6387806112d77dc648c78fcc0
+notes=À l'import, comparaison avec l'ori du même SW de ta base : vert = d'origine, orange = modifiée à l'import, rouge = modifiée dans Camel
+notes=Bandeau « Fichier d'origine » ou « Pas d'origine : X cartes modifiées »
+notes=Clic droit sur une carte : Dégradé (4 coins), Exporter / Importer la carte en CSV (Excel)
+sig=7da704dde5bc7248202cebdf8ad570bdd005b6c4190621ed6a7bb983c9a6dee6af8741400dda28b3ce093c6fffa7f50c8edf42eadce1f50d0344b01452ed0604
