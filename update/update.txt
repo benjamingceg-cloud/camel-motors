@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=92
-file=Camel_motors_v92.exe
-size=8881664
-blake2b=fa5aa9d32efc93485731fd78dc23483607d2a4070add412d3ee4f266753d3ed3319dd8b1bec8b33a5e165c1793e108873fc126b4acced0b1865dfeb193145b16
-notes=Noms de preparation EDC15/EDC16 aussi sur les projets deja crees.
-sig=4f2e3ae4f2de9aaa9ddd8c9570b8826c80f283f50ef51c271ac56c6ad1b77334d2c5a277a28e5533ffc149ca13a6e12f84225d335def99c43ec865043ae0d40f
+version=93
+file=Camel_motors_v93.exe
+size=8893952
+blake2b=b41927a777c99267637c224a843177fa617ea4a0cf085049e21c567cf6dd6bfdf476cd48a68559d0ba65bf5d4776f1bcb2e6bac95131b70f780f70adf878a081
+notes=BMW : algo pour les fichiers nouveaux (maps par structure + ressemblance), bouton Ajouter a ma base.
+sig=0d2554182e00daa2213742777881ad50c97b5da66dc284e48097ad5d2292bf66ab9a1ac9f03f78d928293dacb89adb2ab83fce01f4709a153fa99ea18d971d04
