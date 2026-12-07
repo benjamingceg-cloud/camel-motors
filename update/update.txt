@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=90
-file=Camel_motors_v90.exe
-size=8876032
-blake2b=97fb0fc40885d79f1f30120e6a8ef086819046fd8e8371e19d7dd14f8898926e38187ace80fccb4e8b648b10cd8fe01c5b7953b089a00041b422a31bcc880b2a
-notes=BMW EDC15C/EDC16C reconnus + mappack BMW automatique. Import .kp.
-sig=d812bad63cf1d18ce9c32fb0022ac85b8a91ec468e81465bd36c51d885772a9593ec2fe802902082dfea40d69609336157622207634e567f5c4ab316d023070a
+version=91
+file=Camel_motors_v91.exe
+size=8881152
+blake2b=362f3d010f0f92b4f95bd8f8c5b0358d77df9d56ad3351335f55b07393e368c0d94c32b8e7a0a8403f8770f73f667bd83c6064f914bb2ead1678e12a2258842d
+notes=Maps EDC15/EDC16 en noms de preparation (Driver wish, SVRL...), abreviation Bosch au survol.
+sig=aea972599e81fac67d81eaf06a5543ca6349b2a3bd1ca3256555a72c12f706e2d3dc975f69d69c7e3b4d5a7a7e5d461092836902bd4130750e43ed1b115e310d
