@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=95
-file=Camel_motors_v95.exe
-size=19235328
-blake2b=d0102a361ce0552a397afc959b48caaea9d38522d3006136349ddda1fa93b946eabf9f98c29e387746e9edc7029ce12024e2e1c5b74451c756ce3669bb1e2d5c
-notes=ME7.5 (1.8T) : identification (ref. VAG, HW, SW) + mappack automatique depuis ~100 DAMOS (un DAMOS par calculateur, jamais melanges). Maps principales en haut (Driver's Wish, KFMIRL, LDRXN, KFLDRL, LAMFA, allumage). Import des DAMOS .dam. EDC17 VAG : identification amelioree. Checksum ME7.5 : prochaine version.
-sig=30e4ed553c14055976b3bd2f70e65015994f9e748e756c5348fb59f3eca85570da7b307b308a48c549312546724c169a067522a7191779a26981ca981716ec05
+version=96
+file=Camel_motors_v96.exe
+size=20769792
+blake2b=f89fc5b98e9b628ca9140700d911518e8b60cc61e68b670e063fb88eaec7536c25a35a0228441224aa762d455f04bdf7ca0e1b0e4fb89d01275a0998bb5a0cfd
+notes=ME7.5 : fichiers sans DAMOS exact traites avec le DAMOS le plus proche (un seul). Maps retrouvees meme si les blocs ont bouge (en-tete et axes verifies), incertaines marquees (?). Projet Bosch 24E (A4 1.8T) ajoute. Checksum ME7.5 : pas encore.
+sig=95b274601bfd75752cbe1bd0a58a2c7896e2a15d2d87215b98a23226160c2c8a7328a7ebf9d3c814bfa08467bb325a99566dac2f49eb62cccc7f7768b55db902
