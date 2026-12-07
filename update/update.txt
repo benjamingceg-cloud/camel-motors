@@ -1,10 +1,9 @@
 CAMEL-UPDATE 1
-version=76
-file=Camel_motors_v76.exe
-size=7000064
-blake2b=76d44b39413bcba51fdea32ef0ef44e60b72598b9a2e8e34cdd8560e98127c43c0a9a5cb9343bd06d5fdd662bbde7b19ad024457f8c76c0d05996ee176b3f6e8
-notes=Tableau de bord live : jauges (décrochables), dyno sur route, chronos 0-100 / 80-120
-notes=Véhicule du fichier : marque, modèle, code moteur, ch et Nm d'origine
-notes=Mise à jour automatique depuis GitHub (signée)
-notes=Outils > Signaler un problème (WhatsApp, e-mail ou GitHub)
-sig=71e19a94e51311add4c5048e929d79668e4d8dafd007a6e0e602cb93f37eedef69b4ee637774b600f675eb076234d027ad8481390b9420719c0801c9e464c40d
+version=77
+file=Camel_motors_v77.exe
+size=7004672
+blake2b=4f8a9f80f93581049c939fcd7eee4e7e1f764da8bd3ced59f47712bceb507adc673d61b404cdd7169fb0e722ce8ace534c54533ae10fb94886561385838c173c
+notes=Live Tracing : bouton Aide (i) - quel câble prendre : EDC15 = KKL, EDC16 = J2534 (PCM Tool)
+notes=Le câble conseillé est mis en avant selon le calculateur du fichier ouvert
+notes=Contrôle général et petites corrections
+sig=83668830bf8abb9a6b1a095ca1bfb59523a0678962ddceb4a789df56a6d8d2314d74ec0e4aac0b91fccceb7bb190af2f8a5faefcb92348b594467a04e1ee040f
