@@ -1,10 +1,9 @@
 CAMEL-UPDATE 1
-version=80
-file=Camel_motors_v80.exe
-size=7229440
-blake2b=48688c663440fef1a32b4d8dd14b00aa2da0c77d21181d2011a473d8be4b8cd80e7d4bd029d44ee0683254e6996699603cdfe42adce540dcdf9b59a484ba9e5a
-notes=Live Tracing BMW EDC16 avec le PCM Tool (version test) : détection automatique CAN (E9x) puis ligne K (E46, E60)
-notes=Valeurs BMW : régime, vitesse, turbo, débit d'air, rail, températures ; jauges, dyno, chronos et alarmes
-notes=Journal détaillé de la connexion (j2534_diag.txt) pour corriger les problèmes
-notes=Outils > Live Tracing Map : nouvelle entrée « EDC16 BMW »
-sig=e10aef9864ab0ab389c94872653ddad2179e0cda37e24430756f181ab0bc666eb7f01d8faeb37755f65c2a2949dfca4ddbed635d878a218a137634d37f37e402
+version=81
+file=Camel_motors_v81.exe
+size=7230464
+blake2b=ca18d4022accb613a83f993b42c007e953a33294fcc08a89bbe294099c4e85f346567d181646a14c4265ba2cc95b95b145b5bea0ae44cbf9196f524022a5a544
+notes=Live Tracing classé par marque : VAG (EDC15, EDC16) et BMW (EDC15, EDC16), avec le bon câble indiqué (KKL ou PCM Tool)
+notes=Dans le panneau Live : choix Marque puis Calculateur, le câble suit tout seul
+notes=BMW EDC16 (PCM Tool) en test ; BMW EDC15 (KKL) en préparation
+sig=e5bfaf2d80752aec0f13484a7996786e3718ee30056e3c854ea62d3c7fe16a9985f3e39b5e7172b0f9119b77574608a059d4ce2bb52f19db2d36861377344402
