@@ -1,8 +1,8 @@
 CAMEL-UPDATE 1
-version=86
-file=Camel_motors_v86.exe
-size=6755328
-blake2b=6841cf5e84990ecf8435c2f881cf3dc10f17f27fe15db48218f0fd8523a0834a447a063afe1e266c8735e8afdece1d8f0a590f4b8170ebc7c28ef18be7b87bfa
-notes=Camel démarre maintenant aussi sous Windows 7 (plus besoin des DLL api-ms-win-crt)
-notes=Mises à jour automatiques compatibles Windows 7 (TLS 1.2)
-sig=e87092123f71d28ca954069c78c9d1160c9bbdb8380cf21f742cbc2aecee7eb9d0571fdbcfd4d97cc199bdbab8e1b297c5dd7ced7ea7aaa71e3f2b91f125b103
+version=87
+file=Camel_motors_v87.exe
+size=6852608
+blake2b=89fd4611a6dd3aa6481976dfb099ec5f81e2c3699a2c3fe31080f25dd8fbc7d0c41ccb0b220f4c07a9431ab2467e0512b59c58464342b866e2f6fa61eace8f84
+notes=Nouvelle langue : bosniaque (Paramètres > Langue > Bosanski)
+notes=Camel démarre aussi sous Windows 7
+sig=f2dee8f083cf6f6525e1d1bf71fcb855c2455cd069d84489ccb3a6c43b57b5ad43295ed9dfc7af2323b44ec9d0107b522b1d13dc9ed8107d1bd39d15aa4b8609
