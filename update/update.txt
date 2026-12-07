@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=94
-file=Camel_motors_v94.exe
-size=8922624
-blake2b=e96bd73ad4ce879de02cf05af6ee109ec076e00e3a6679ff327772d0d549f36f25aeb564299b35c0bff6f97edf850244e3d1ec62ea44f46dcd433c5ada744741
-notes=BMW EDC16 : noms des listings, maps principales en haut.
-sig=0654fff2d7b32b6e0fe17c576c68ec76f1ef367fb6d9c3808b8c3cc3b156f59d4a7a690103946366411706f700f229e5cdd6d5f0d78ece3b501beee3abe82d09
+version=95
+file=Camel_motors_v95.exe
+size=19235328
+blake2b=d0102a361ce0552a397afc959b48caaea9d38522d3006136349ddda1fa93b946eabf9f98c29e387746e9edc7029ce12024e2e1c5b74451c756ce3669bb1e2d5c
+notes=ME7.5 (1.8T) : identification (ref. VAG, HW, SW) + mappack automatique depuis ~100 DAMOS (un DAMOS par calculateur, jamais melanges). Maps principales en haut (Driver's Wish, KFMIRL, LDRXN, KFLDRL, LAMFA, allumage). Import des DAMOS .dam. EDC17 VAG : identification amelioree. Checksum ME7.5 : prochaine version.
+sig=30e4ed553c14055976b3bd2f70e65015994f9e748e756c5348fb59f3eca85570da7b307b308a48c549312546724c169a067522a7191779a26981ca981716ec05
