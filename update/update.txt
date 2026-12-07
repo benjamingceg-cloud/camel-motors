@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=91
-file=Camel_motors_v91.exe
-size=8881152
-blake2b=362f3d010f0f92b4f95bd8f8c5b0358d77df9d56ad3351335f55b07393e368c0d94c32b8e7a0a8403f8770f73f667bd83c6064f914bb2ead1678e12a2258842d
-notes=Maps EDC15/EDC16 en noms de preparation (Driver wish, SVRL...), abreviation Bosch au survol.
-sig=aea972599e81fac67d81eaf06a5543ca6349b2a3bd1ca3256555a72c12f706e2d3dc975f69d69c7e3b4d5a7a7e5d461092836902bd4130750e43ed1b115e310d
+version=92
+file=Camel_motors_v92.exe
+size=8881664
+blake2b=fa5aa9d32efc93485731fd78dc23483607d2a4070add412d3ee4f266753d3ed3319dd8b1bec8b33a5e165c1793e108873fc126b4acced0b1865dfeb193145b16
+notes=Noms de preparation EDC15/EDC16 aussi sur les projets deja crees.
+sig=4f2e3ae4f2de9aaa9ddd8c9570b8826c80f283f50ef51c271ac56c6ad1b77334d2c5a277a28e5533ffc149ca13a6e12f84225d335def99c43ec865043ae0d40f
