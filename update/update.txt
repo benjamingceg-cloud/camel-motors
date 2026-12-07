@@ -1,10 +1,10 @@
 CAMEL-UPDATE 1
-version=79
-file=Camel_motors_v79.exe
-size=7025152
-blake2b=f8215907c64a8d0560962feb93e7615c588bdbed014eedb3708ca90d53a831eca01d8b3b9add0fb2e92e429b99f6b87262e22bf6ecd3898ee928b3c55b2d8d3c
-notes=Shift light dans le tableau de bord live : régimes et luminosité réglables, bouton pour l'éteindre
-notes=Alarmes en live : régime, turbo, surpression, températures (bandeau rouge + bip)
-notes=Analyse automatique du log : turbo, fumée (lambda), débit d'air, rail, avec la carte à vérifier
-notes=Petite note « Nouveautés » à chaque nouvelle version
-sig=61b1b992daf556a53755068c2fd522aa494b9e9937c4fc432290d8a6db19c578780ca150180a09e0ebc6a1ec31ba566b6541c4d279e1e18ea057e32e3bfaa102
+version=80
+file=Camel_motors_v80.exe
+size=7229440
+blake2b=48688c663440fef1a32b4d8dd14b00aa2da0c77d21181d2011a473d8be4b8cd80e7d4bd029d44ee0683254e6996699603cdfe42adce540dcdf9b59a484ba9e5a
+notes=Live Tracing BMW EDC16 avec le PCM Tool (version test) : détection automatique CAN (E9x) puis ligne K (E46, E60)
+notes=Valeurs BMW : régime, vitesse, turbo, débit d'air, rail, températures ; jauges, dyno, chronos et alarmes
+notes=Journal détaillé de la connexion (j2534_diag.txt) pour corriger les problèmes
+notes=Outils > Live Tracing Map : nouvelle entrée « EDC16 BMW »
+sig=e10aef9864ab0ab389c94872653ddad2179e0cda37e24430756f181ab0bc666eb7f01d8faeb37755f65c2a2949dfca4ddbed635d878a218a137634d37f37e402
