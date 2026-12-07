@@ -1,8 +1,7 @@
 CAMEL-UPDATE 1
-version=88
-file=Camel_motors_v88.exe
-size=6874112
-blake2b=a20f856212f18246a0279eade698ff9e7e0cc34dfa3687269b688d45e363b100354902977475f6505c39d2ef3851d4828e4ba5f92f515efd9b29e29baf7ccc55
-notes=Import des damos A2L (BMW...) avec recalage automatique sur SW voisin.
-notes=Ouverture des fichiers .hex/.H389 des damos.
-sig=52822d1bd2ef3aeb5a8ce5da9418a4dc1da2c8ff82249cc966e7230a8af28bb3d218d885cb4a1babab3e7453d8bcf5fcb0eafdbb6a459d2234b5cda066ab7a07
+version=89
+file=Camel_motors_v89.exe
+size=6879744
+blake2b=ca1107f1bbc0e5fbcd8a7b377f1fc8ea5ca7f35a2b2e1961ea8f08c874dafb8e4693563fc6d76dd9138b45fcec3e0f6f32a7170177fe882d18249e4fea2b5f04
+notes=Ouverture des anciens projets WinOLS (.ols BMW EDC15/EDC16) avec maps et axes.
+sig=04dee5ad15ff88429b572f678c236ed57d64924a1d51ab9017b4c1219d7f0bf5e8e6118096b833c46b065c5386d212036f7e21fd882bee2c9cd2cbbf68616a0d
