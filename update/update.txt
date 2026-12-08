@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=98
-file=Camel_motors_v98.exe
-size=21972480
-blake2b=834e95f31fbd105a5a8b2db6ca5aec577bd22cc537187c7c93892c573db3ef82ad141ccab0d03bd2df701420aa955d136c5221f71469b1482b932f71afbe3f30
-notes=Cartes : taper un chiffre sur la selection met la valeur telle quelle (-7 = -7). Plus d'addition cachee avec + / - : addition et % avec les boutons en haut.
-sig=321e841eaf036a80c12d35bc10ce34132476354918cc929d4e7e89a5b39aae3d00db8cf2187c7dc2bba83e9b99ea5d6f8f92fa2867afcfba9910f346a2e6ac0a
+version=99
+file=Camel_motors_v99.exe
+size=22861824
+blake2b=884c5ecf9e8a47b52bcf2f57266217ded8226e717c6489a3e795ef448dc1279089d422f70815d18e17f70af3f744810ea5258f5b85bda1d3869f0658dbdedb1b
+notes=Checksum ME7.5 automatique (ME7Sum). Checksum non corrigee en rouge + alerte a l'export. Bouton Re-detecter. EDC15/16 VAG : maps principales en haut. Solutions EDC15 : multimap 3 maps, volet admission, bougies, Vmax.
+sig=5559fcb351c54d3567b6e2b9d5c81121542186b66f4b44c7c33e7e8534297050aa573ed6573dc98a2c9426dadb39cb797336d12903b81d6369fc32186e5f450e
