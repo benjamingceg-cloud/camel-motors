@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=113
-file=Camel_motors_v113.exe
-size=35917312
-blake2b=64af917d85dc9881e99322663edd7dd2ca7e7381dab87f2c6bf3ebaba8b7888128d996a9018283f7ed29df897e97be443f308f03e779326a6965757e6a1705c8
-notes=Base de fichiers : le dossier Ori du trieur sert seul de reference.
-sig=342b5a76dcf47551f50c4d587066caf0c2d9dd64dcc2a527b0d15b86d00c000bb80706e3295da9074376bf78dbdf53beca0ad8fd5d4db3cdd2c2fbc517e95608
+version=114
+file=Camel_motors_v114.exe
+size=35918848
+blake2b=665079c3e26444a593b2bdd7473a143290768b5da72f2519cf855103966697ba9ad9d0c466a08f2d30825d0bb2961dc9a6604ea71b6bc3fbc98b466a17fc52cb
+notes=Corrige : le programme se figeait (choix du dossier, gros fichiers EDC17 / MED17).
+sig=754d8043353c4d4eb147dc2c0fa64d1dac871e67dff8b40aa93d76ba98e77df837aa5f94ad12d91b0f22f8ed2505e4057a6ec9003e15e7b2b1a4cb711c12cd05
