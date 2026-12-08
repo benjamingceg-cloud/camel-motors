@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=102
-file=Camel_motors_v102.exe
-size=23743488
-blake2b=bdbfda509ca110cd2c8faf2f039b0b3e218d5d41b8d9dc5007d4ff96516c5385296f6850d86ba211ed51738532443487659fab176a3bf707ece8f8ec1de50fdf
-notes=Appliquer un patch JSON (IMPORT .json, verifie les octets d'origine, nouvelle version). DTC BMW EDC16/EDC15C, ME7.5.
-sig=5439669a6af0131383cac30517a07981fcc2723d49e0e09be82638a75c2ff656e3d24c8a78e68934c9bf89f12e13c1eb0c68058e2f8350e8069c005d82547203
+version=103
+file=Camel_motors_v103.exe
+size=24235008
+blake2b=55d9d49c3b624379d86ee42284c25b49b026dbceaeeba856c9ad19e223c1c692c6151c15dc44547b356cbb7f11762024d72d34d1afaf68d542c8a4bdede7109b
+notes=MED9.1 2.0 TFSI reconnu (identification, mappack de base). IMPORT accepte A2L/DAMOS avec recalage cartes + axes.
+sig=745cc7639f3a8c4654205786b63318d5fca6a7008ff8f81277be91f8f415aedd1b3898d81934de87c4203f071bd219c7bce1475c269edd4abc32af773b3bc40c
