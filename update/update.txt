@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=100
-file=Camel_motors_v100.exe
-size=23608832
-blake2b=f822a3b29bfef1e2825ddad48d0ad0fd6c8c7742292c4425fe18f783cefb054907fd3315d0f501e1da88c001640b05ec06db93e1c932a61f16dce09b21fa778e
-notes=Codes defauts (DTC) ME7.5 : liste des codes P avec description, desactiver / reactiver (ON/OFF). Multimap EDC15 retire des solutions (bascule non fonctionnelle).
-sig=191e86094e4f1ff5fb08b08e5d56697f469b15a6c38a486ff5b5e4e6ff8b99482145d1df6b86f84c49792f9437c2b1afc13fffa0267f9500e9667bad13867b0d
+version=101
+file=Camel_motors_v101.exe
+size=23740416
+blake2b=020ccfc8bad109442b72502c41b8befbc74ba828d29256e6a5b8ca713440cf9dafe939df262f9f98d48724a5688aff3a2c3ea4ec6bd835a7b91d2c9acdff233a
+notes=Codes defauts BMW EDC16 et EDC15C : liste avec nom francais de la piece, desactiver / reactiver (ON/OFF). ME7.5 DTC (v100).
+sig=5dfa62e8a265950138668f5a874cdde66bb1c06d9ec6d7aa103173161db9b0fd856f8c34529b66b3cd704c198520a835b8395322b0f83d98b83da76b5cb23003
