@@ -1,8 +1,7 @@
 CAMEL-UPDATE 1
-version=111
-file=Camel_motors_v111.exe
-size=35915776
-blake2b=871415034e6626caa4b36298d1f0133b21c2c6f4a76fe1fd904d1c10fa345904680bde54d5e8b28ba62b8c4c7652a7cad456059720f105900155ff9dc0815c31
-notes=Bouton Ori | Mod : Ori = le fichier compare, sinon l ori de ta base pour ce SW.
-notes=En Mod, cases encadrees = differences avec ce fichier.
-sig=a46a0c15e1399e50086bd717a61cda44a49248023ff2a43d0658b08185695592ac3a553ba868fdfad2c5cad84a694a37301b5f4bcf2e11fdd7f3da036d1d7d02
+version=112
+file=Camel_motors_v112.exe
+size=35916800
+blake2b=c38a0c1655f1050a30f80f93be5f0462b09f49460022d66ddff2ffd469a534940e491a3fde67eb0cbe5ed8fed2b12b72d6ff26968fe450080587038452048818
+notes=Base de fichiers : choix du dossier corrige + bouton Coller le chemin.
+sig=b07262f8d3462a501495b913877cb399c8c10fa5b58002746eacc12f38c03ef4e4258670e7626a78af24fa3b8ea0d530fb3c4315855f1d72053c516ee0302603
