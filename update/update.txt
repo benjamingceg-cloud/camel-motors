@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=101
-file=Camel_motors_v101.exe
-size=23740416
-blake2b=020ccfc8bad109442b72502c41b8befbc74ba828d29256e6a5b8ca713440cf9dafe939df262f9f98d48724a5688aff3a2c3ea4ec6bd835a7b91d2c9acdff233a
-notes=Codes defauts BMW EDC16 et EDC15C : liste avec nom francais de la piece, desactiver / reactiver (ON/OFF). ME7.5 DTC (v100).
-sig=5dfa62e8a265950138668f5a874cdde66bb1c06d9ec6d7aa103173161db9b0fd856f8c34529b66b3cd704c198520a835b8395322b0f83d98b83da76b5cb23003
+version=102
+file=Camel_motors_v102.exe
+size=23743488
+blake2b=bdbfda509ca110cd2c8faf2f039b0b3e218d5d41b8d9dc5007d4ff96516c5385296f6850d86ba211ed51738532443487659fab176a3bf707ece8f8ec1de50fdf
+notes=Appliquer un patch JSON (IMPORT .json, verifie les octets d'origine, nouvelle version). DTC BMW EDC16/EDC15C, ME7.5.
+sig=5439669a6af0131383cac30517a07981fcc2723d49e0e09be82638a75c2ff656e3d24c8a78e68934c9bf89f12e13c1eb0c68058e2f8350e8069c005d82547203
