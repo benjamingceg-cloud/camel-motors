@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=97
-file=Camel_motors_v97.exe
-size=21972992
-blake2b=164e279efe114080476a04a018854da818cb42f7ddd3a2b46327354d8f8b28a50a247ccf536629e035d6d59fd3b3fc7b479b2405f40727cbf0fec742e3346ba2
-notes=ME7.5 : Ma base ne remplace plus le DAMOS (A4 = algo seulement corrige). Projets ME7.5/BMW re-detectes a l'ouverture. Solutions ME7.5 : air secondaire, sonde arriere, catalyseur, EGR/EVAP OFF. Checksum ME7.5 : pas encore.
-sig=ddbb41adfa0a481c314946bc3aa275af39021c3382bb6930b4a20828d8e2b44b8f91025cf85a3508fee589c813262fd3d31c3ac8c0d747a6cf2a37b9ee260c0d
+version=98
+file=Camel_motors_v98.exe
+size=21972480
+blake2b=834e95f31fbd105a5a8b2db6ca5aec577bd22cc537187c7c93892c573db3ef82ad141ccab0d03bd2df701420aa955d136c5221f71469b1482b932f71afbe3f30
+notes=Cartes : taper un chiffre sur la selection met la valeur telle quelle (-7 = -7). Plus d'addition cachee avec + / - : addition et % avec les boutons en haut.
+sig=321e841eaf036a80c12d35bc10ce34132476354918cc929d4e7e89a5b39aae3d00db8cf2187c7dc2bba83e9b99ea5d6f8f92fa2867afcfba9910f346a2e6ac0a
