@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=103
-file=Camel_motors_v103.exe
-size=24235008
-blake2b=55d9d49c3b624379d86ee42284c25b49b026dbceaeeba856c9ad19e223c1c692c6151c15dc44547b356cbb7f11762024d72d34d1afaf68d542c8a4bdede7109b
-notes=MED9.1 2.0 TFSI reconnu (identification, mappack de base). IMPORT accepte A2L/DAMOS avec recalage cartes + axes.
-sig=745cc7639f3a8c4654205786b63318d5fca6a7008ff8f81277be91f8f415aedd1b3898d81934de87c4203f071bd219c7bce1475c269edd4abc32af773b3bc40c
+version=104
+file=Camel_motors_v104.exe
+size=28493312
+blake2b=8abc2d7605f036ec86fbcc9c2750e6729c625cc4c12895e40b62af39681322ce3e3320b88cf406792eee9bb12d05f901f2deca414ae2490cad6a8b59b20e3662
+notes=MED9.1 mappack maison (DAMOS du meme logiciel), plus de cartes MED9 estimees fausses, A2L d'un autre logiciel dans 6 - A verifier.
+sig=4d5a46dcec199934fccf80d8a4820de362e3f7091143bd886b7cff739227a089a607ddb164465613c680d7d62f143d1456718935f66ab7a5e1af78b72dbdb40d
