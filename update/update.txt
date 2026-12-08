@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=105
-file=Camel_motors_v105.exe
-size=28495872
-blake2b=696d8c7aa955f0a0b47e7ce56abbab98aae62c33a5ea3fcb4f5bdddd632c243ab23d47aa1103fbc6b5768660bc3b1bc36ae69dd334632c7f6408f40e6cfbf59a
-notes=Identification amelioree : n de piece VAG 906/907, HW 0281/0261, SW 1037 sur toutes les familles ; MED9 PN/HW/SW ; EDC15 VP37 reconnu.
-sig=2f294fe2854b584ffd9bd0842f99ef3a63d9ae7ab2000d058a64263431b597364a2aa19a582f0f32a3253651b3fdb38823ebc96f210f318cc014816a09429102
+version=106
+file=Camel_motors_v106.exe
+size=28499968
+blake2b=ae9a735cb50745e7603eb9149ecbe0981968f0e31133ec83649a5f9b45bbff8cecef9f732e6fda58375b033a588c7be257357fca5607f985992551bd6db7a961
+notes=Base de fichiers : nouveaux fichiers identifies + rapport GitHub (identification seulement).
+sig=639ee5317820f0a27ec4521d0a7d6144cf778652ca0ca289082d8ce60efe1d302ac18806a44bfbce2af96b32f486abb01f05d35111294f8cd84bda3a7bbc8f09
