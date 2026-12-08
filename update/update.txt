@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=96
-file=Camel_motors_v96.exe
-size=20769792
-blake2b=f89fc5b98e9b628ca9140700d911518e8b60cc61e68b670e063fb88eaec7536c25a35a0228441224aa762d455f04bdf7ca0e1b0e4fb89d01275a0998bb5a0cfd
-notes=ME7.5 : fichiers sans DAMOS exact traites avec le DAMOS le plus proche (un seul). Maps retrouvees meme si les blocs ont bouge (en-tete et axes verifies), incertaines marquees (?). Projet Bosch 24E (A4 1.8T) ajoute. Checksum ME7.5 : pas encore.
-sig=95b274601bfd75752cbe1bd0a58a2c7896e2a15d2d87215b98a23226160c2c8a7328a7ebf9d3c814bfa08467bb325a99566dac2f49eb62cccc7f7768b55db902
+version=97
+file=Camel_motors_v97.exe
+size=21972992
+blake2b=164e279efe114080476a04a018854da818cb42f7ddd3a2b46327354d8f8b28a50a247ccf536629e035d6d59fd3b3fc7b479b2405f40727cbf0fec742e3346ba2
+notes=ME7.5 : Ma base ne remplace plus le DAMOS (A4 = algo seulement corrige). Projets ME7.5/BMW re-detectes a l'ouverture. Solutions ME7.5 : air secondaire, sonde arriere, catalyseur, EGR/EVAP OFF. Checksum ME7.5 : pas encore.
+sig=ddbb41adfa0a481c314946bc3aa275af39021c3382bb6930b4a20828d8e2b44b8f91025cf85a3508fee589c813262fd3d31c3ac8c0d747a6cf2a37b9ee260c0d
