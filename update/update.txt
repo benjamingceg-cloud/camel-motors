@@ -1,8 +1,9 @@
 CAMEL-UPDATE 1
-version=108
-file=Camel_motors_v108.exe
-size=28507648
-blake2b=02005a2c4e83e94645e40774ac56ca5db8023fd245c8589076fa5e4e82d2283ed8a61532798baa9da85be5a357999c1562f3ac2859f106348cddf09626af09e2
-notes=Comparer avec un fichier : bouton Afficher pour voir la carte.
-notes=Corrections.
-sig=5fc98d3c64e4cf72b6553cfefd5a68a38f8bfd188aaf3b2a204fa22d7bfd3f4cea9657c6c0f156ffac98e8a1ef98409e107a0eb502b633d0dcb148c02e669307
+version=109
+file=Camel_motors_v109.exe
+size=29481472
+blake2b=5bc7dbbeb845b3f563f3a9c0e20b173c792b215774706c3a5f94cbd00f6214e0d5fe199b7718ecf43e61e938ea6cc9051c8ea5cb3042fa962c3d7a0a5498a2dd
+notes=EDC16 TDI (U34) : mappack exact pour 120 SW.
+notes=Import des anciens projets WinOLS : beaucoup plus de cartes lues.
+notes=MED9.1 : un damos de plus.
+sig=8beadd3ffbc63222e47142a1ef547afbb7c8dba51f2db25e7993133cbe7c4d0e71f2ad846f85c52570a44c3f763ac45698ddf9e4d9cce4c76d4d4c5193fde200
