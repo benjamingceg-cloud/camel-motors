@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=104
-file=Camel_motors_v104.exe
-size=28493312
-blake2b=8abc2d7605f036ec86fbcc9c2750e6729c625cc4c12895e40b62af39681322ce3e3320b88cf406792eee9bb12d05f901f2deca414ae2490cad6a8b59b20e3662
-notes=MED9.1 mappack maison (DAMOS du meme logiciel), plus de cartes MED9 estimees fausses, A2L d'un autre logiciel dans 6 - A verifier.
-sig=4d5a46dcec199934fccf80d8a4820de362e3f7091143bd886b7cff739227a089a607ddb164465613c680d7d62f143d1456718935f66ab7a5e1af78b72dbdb40d
+version=105
+file=Camel_motors_v105.exe
+size=28495872
+blake2b=696d8c7aa955f0a0b47e7ce56abbab98aae62c33a5ea3fcb4f5bdddd632c243ab23d47aa1103fbc6b5768660bc3b1bc36ae69dd334632c7f6408f40e6cfbf59a
+notes=Identification amelioree : n de piece VAG 906/907, HW 0281/0261, SW 1037 sur toutes les familles ; MED9 PN/HW/SW ; EDC15 VP37 reconnu.
+sig=2f294fe2854b584ffd9bd0842f99ef3a63d9ae7ab2000d058a64263431b597364a2aa19a582f0f32a3253651b3fdb38823ebc96f210f318cc014816a09429102
