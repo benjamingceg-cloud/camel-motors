@@ -1,8 +1,8 @@
 CAMEL-UPDATE 1
-version=110
-file=Camel_motors_v110.exe
-size=35914240
-blake2b=6c6ce67a832cc6e5abf0c25d022a60aa92e0c6ea6502880102043a8718a4ae0ea380327cc4b8c5e5889686ef840d012fd82a35a09a7ff425f0c07eb28974370f
-notes=MED17 / EDC17 : identification amelioree (essence / diesel, variantes).
-notes=MED17 / EDC17 : cartes nommees et classees quand un damos proche existe.
-sig=6d6e1bee0a3df0aa18a6a63739d6fe1c69a33166ffebd75a998c398f5b568186acb1ef8b9dd160f4d786ee8a9e540e93cf85988250fa4ce8f98485a88242a905
+version=111
+file=Camel_motors_v111.exe
+size=35915776
+blake2b=871415034e6626caa4b36298d1f0133b21c2c6f4a76fe1fd904d1c10fa345904680bde54d5e8b28ba62b8c4c7652a7cad456059720f105900155ff9dc0815c31
+notes=Bouton Ori | Mod : Ori = le fichier compare, sinon l ori de ta base pour ce SW.
+notes=En Mod, cases encadrees = differences avec ce fichier.
+sig=a46a0c15e1399e50086bd717a61cda44a49248023ff2a43d0658b08185695592ac3a553ba868fdfad2c5cad84a694a37301b5f4bcf2e11fdd7f3da036d1d7d02
