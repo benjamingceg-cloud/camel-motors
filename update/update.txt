@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=117
-file=Camel_motors_v117.exe
-size=35947520
-blake2b=478dd6d519e8d819482bc7b478eaf33f8e75feb8e0e99602340b4d78e34c86274a9ad9bf02b35d8096240c942647ce68ce1093b30d211c479b62c957adf8c01b
-notes=v117 : 6 listes EDC17 (C46, CP14, CP20) + 4 listes BMW EDC16 (120d, 320d, X5 E70) ; SW freres (meme liste si memes adresses, en-tetes verifies).
-sig=72f79217f5192123f256c95ec080094cb3dfd3dff6c548d09917c75bbd30716001a8f2d74e130b8a9f86e75c7f6bf669fc06cae868050824510e6361eed17500
+version=118
+file=Camel_motors_v118.exe
+size=35949056
+blake2b=54c8d0bdad2bc67d494ab36ba8c726c8be77cab11818299a591610052a6c53b1ddf2928e1e13e138749d74d769e10d0189cde6bf5c74612aec81cc890aa26abd
+notes=v118 : valeurs physiques (Nm, mg, bar, mbar, deg, km/h) sur les maps des listes ; mappack range par type comme la liste.
+sig=1980dea6e415aac385f8c8563dac71f0006a0ddb493338f99f1f447828aa3db8ca6b0b1a3662380a2b03bb8c9125948377919490a3895809cda59d8daed3c309
