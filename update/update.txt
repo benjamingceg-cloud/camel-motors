@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=119
-file=Camel_motors_v119.exe
+version=120
+file=Camel_motors_v120.exe
 size=35955200
-blake2b=1f7612687c9700c195d191a284b64ef96b858e0a446b3748a1dfbca0f4ea5155c6e1bbe83c9e89d1100e069e30877fbed5f98afef6df44695be25f2f8e423f63
-notes=v119 : unites Nm/mg/bar aussi sans liste, dossiers par type ; 3D : multi-points (Ctrl+clic), molette = monter la selection en rampe (zoom sans selection), Lisser / Lineariser, +x % sur le point.
-sig=d836d532890819eb1e878556a92c4f14f1ca9788be9320e371dbf923371bacc9337b42e71454b03351b12f280482b9315e6a076ca4fc6d39cce1430124d0fe02
+blake2b=2ac96ca28fcd1353ec5c0b9baa1dff365f0d756b651e7e2150a7787588438929685137f0fcc11616c794e0c3cb4629388b70be24288792351ad9b30fe638f495
+notes=v120 : les projets deja ouverts sont re-detectes tout seuls (unites Nm/mg/bar, dossiers par type) ; 3D multi-points et molette.
+sig=aacf1333e844916ac78ee9703265152dd31cbd09d2000c9f0ce21077b886388c1a9998204170e442ff962f83a409eec6f2c27892b85934dccd55b872c4e3710d
