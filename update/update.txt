@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=130
-file=Camel_motors_v130.exe
-size=31397376
-blake2b=8792d88287d58f94723e64b6b332fd888748aa3b53c1c0e143cfb72065ba7fb28b9ebc6c92be33d2c84c42e34abba0aeb7d5b01461bda3eeab46eff551602bf3
-notes=v130 : damos ranges par familles (colonne Famille, point vert / orange / rouge selon la surete du damos) ; switches Bosch relies aux Solutions sur MED17, MEVD17 et MED9 ; Peugeot 206 1.4 HDi avec unites ; listes BMW 320d 1037381341 et Audi 2.0 TDI 1037506148 ; base de 298 damos verifies.
-sig=d8043500932acac33bf284bedfd97422cc1132917fdbaaed51fe62177f4c4ec4c4751be8a77b13ad127d50f6b15a857057a58773da74fda5d050ab83bfce3300
+version=131
+file=Camel_motors_v131.exe
+size=31398400
+blake2b=3ad74b2ae55471bef61fff639d5c45a0772be2f8083638dc37ba6dc5e17df1625f8d3b2096a99ea75fb87a5d809ba9b58ee8874d63e9a51499046502adcca8c7
+notes=v131 : mises a jour verifiees au demarrage puis toutes les 30 minutes (plus de mise a jour ratee) ; damos ranges par familles ; switches Bosch relies aux Solutions sur MED17, MEVD17 et MED9 ; Peugeot 206 1.4 HDi ; listes BMW 1037381341 et Audi 1037506148.
+sig=1b8c3ef5334dc01b5f02ed471026daab43c56f14fdcfe8bc7fd228a3b1ef0e25d87ab1a78e2d9d08e45d8f828740eca8803a9bd031e4ffd810984fc5c9122e05
