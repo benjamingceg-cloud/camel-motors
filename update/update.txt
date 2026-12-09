@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=128
-file=Camel_motors_v128.exe
-size=31454208
-blake2b=9fb7f3b99f2ba2ca140daef03e039e5565a1eeba04088c36ccdb277d0316e9c2b32a946275e3ac200cc9d0b4b86b07e5ebda4b85483bb045724c220b106472d7
-notes=v128 : codes defauts OFF/ON sur MED17 et MEVD17 + Pack stage 1 ; limiteur de vitesse OFF MED17 ; nouveaux calculateurs (PSA EDC16C34, SIMOS 8.2, PPD1, PCR2.1, Siemens SID) ; base de 299 damos verifies.
-sig=d15fafb613f437e9f6b907b3d2d49fe78908971e77bf459143778439870ec287a5133d0ddcb9bce3f63ae20a9f332c11ba10031d904cde1391e6ba06cca36604
+version=129
+file=Camel_motors_v129.exe
+size=31455232
+blake2b=6ec1a3094374d771e4b490fe3b75abce98528dc83024c52d45e5a886707fa362ab94ff02f9837d44a6fb37207f73024d99c5c1dff37a05ac41d659ddeb57df27
+notes=v129 : Peugeot 206 1.4 HDi (EDC16C34) reconnu comme PSA avec 32 maps, type corrige tout seul dans les anciens projets ; codes defauts OFF/ON sur MED17 et MEVD17 ; nouveaux calculateurs (PSA EDC16C34, SIMOS 8.2, PPD1, PCR2.1, Siemens SID) ; base de 299 damos verifies.
+sig=15c70f99a41dbc958d6eb67c9182757c939beb02b722adead268700ec9aab94bb287c1b7b7ea9095493078fcc05ad07b53da8581789cb42e1977b38caf12a008
