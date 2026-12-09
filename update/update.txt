@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=120
-file=Camel_motors_v120.exe
-size=35955200
-blake2b=2ac96ca28fcd1353ec5c0b9baa1dff365f0d756b651e7e2150a7787588438929685137f0fcc11616c794e0c3cb4629388b70be24288792351ad9b30fe638f495
-notes=v120 : les projets deja ouverts sont re-detectes tout seuls (unites Nm/mg/bar, dossiers par type) ; 3D multi-points et molette.
-sig=aacf1333e844916ac78ee9703265152dd31cbd09d2000c9f0ce21077b886388c1a9998204170e442ff962f83a409eec6f2c27892b85934dccd55b872c4e3710d
+version=128
+file=Camel_motors_v128.exe
+size=31454208
+blake2b=9fb7f3b99f2ba2ca140daef03e039e5565a1eeba04088c36ccdb277d0316e9c2b32a946275e3ac200cc9d0b4b86b07e5ebda4b85483bb045724c220b106472d7
+notes=v128 : codes defauts OFF/ON sur MED17 et MEVD17 + Pack stage 1 ; limiteur de vitesse OFF MED17 ; nouveaux calculateurs (PSA EDC16C34, SIMOS 8.2, PPD1, PCR2.1, Siemens SID) ; base de 299 damos verifies.
+sig=d15fafb613f437e9f6b907b3d2d49fe78908971e77bf459143778439870ec287a5133d0ddcb9bce3f63ae20a9f332c11ba10031d904cde1391e6ba06cca36604
