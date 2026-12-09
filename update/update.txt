@@ -1,7 +1,8 @@
 CAMEL-UPDATE 1
-version=114
-file=Camel_motors_v114.exe
-size=35918848
-blake2b=665079c3e26444a593b2bdd7473a143290768b5da72f2519cf855103966697ba9ad9d0c466a08f2d30825d0bb2961dc9a6604ea71b6bc3fbc98b466a17fc52cb
-notes=Corrige : le programme se figeait (choix du dossier, gros fichiers EDC17 / MED17).
-sig=754d8043353c4d4eb147dc2c0fa64d1dac871e67dff8b40aa93d76ba98e77df837aa5f94ad12d91b0f22f8ed2505e4057a6ec9003e15e7b2b1a4cb711c12cd05
+version=115
+file=Camel_motors_v115.exe
+size=35924480
+blake2b=2129d36d3a2dab00c281008cc27d827cc3295f6bc527e377de69e78c5ada91ff4480fdbbbcb0859a7e4f62f137951527142fc8b6e51c6fdcae5e4431a20ceabe
+notes=EDC17 C46 Golf 6 2.0 TDI (1037561737) : 88 cartes nommees et classees.
+notes=Nouveau : liste de cartes par SW.
+sig=425db5db6d9c668d88f3bd0b2b19b09f12800efb2b72d11caa54ba1516b36a75db095bc335d7498f9a809fa9d1b51b73baa09f3890653cb8141d7500bb977a07
