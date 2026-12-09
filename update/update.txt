@@ -1,8 +1,7 @@
 CAMEL-UPDATE 1
-version=115
-file=Camel_motors_v115.exe
-size=35924480
-blake2b=2129d36d3a2dab00c281008cc27d827cc3295f6bc527e377de69e78c5ada91ff4480fdbbbcb0859a7e4f62f137951527142fc8b6e51c6fdcae5e4431a20ceabe
-notes=EDC17 C46 Golf 6 2.0 TDI (1037561737) : 88 cartes nommees et classees.
-notes=Nouveau : liste de cartes par SW.
-sig=425db5db6d9c668d88f3bd0b2b19b09f12800efb2b72d11caa54ba1516b36a75db095bc335d7498f9a809fa9d1b51b73baa09f3890653cb8141d7500bb977a07
+version=116
+file=Camel_motors_v116.exe
+size=35927552
+blake2b=0f556418de8f9b4d75df95b591d97fee4757229fbf99291db08a9e63e24c45e22b8613f397fad38c56ce3813c0105bcf1874d607ed17bc8217a60653ce8c88de
+notes=Listes de cartes EDC17 : Golf 6 C46 et CP14 CEGA (1037564059).
+sig=e4b67bad72b08b706f942dec7fe328c3481786fea7dc798189c83ee341b206c45056b4f141f0dddaa2e7fb268b971f04b8aeae5ef04a2163794b376307dfa106
