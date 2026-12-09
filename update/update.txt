@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=129
-file=Camel_motors_v129.exe
-size=31455232
-blake2b=6ec1a3094374d771e4b490fe3b75abce98528dc83024c52d45e5a886707fa362ab94ff02f9837d44a6fb37207f73024d99c5c1dff37a05ac41d659ddeb57df27
-notes=v129 : Peugeot 206 1.4 HDi (EDC16C34) reconnu comme PSA avec 32 maps, type corrige tout seul dans les anciens projets ; codes defauts OFF/ON sur MED17 et MEVD17 ; nouveaux calculateurs (PSA EDC16C34, SIMOS 8.2, PPD1, PCR2.1, Siemens SID) ; base de 299 damos verifies.
-sig=15c70f99a41dbc958d6eb67c9182757c939beb02b722adead268700ec9aab94bb287c1b7b7ea9095493078fcc05ad07b53da8581789cb42e1977b38caf12a008
+version=130
+file=Camel_motors_v130.exe
+size=31397376
+blake2b=8792d88287d58f94723e64b6b332fd888748aa3b53c1c0e143cfb72065ba7fb28b9ebc6c92be33d2c84c42e34abba0aeb7d5b01461bda3eeab46eff551602bf3
+notes=v130 : damos ranges par familles (colonne Famille, point vert / orange / rouge selon la surete du damos) ; switches Bosch relies aux Solutions sur MED17, MEVD17 et MED9 ; Peugeot 206 1.4 HDi avec unites ; listes BMW 320d 1037381341 et Audi 2.0 TDI 1037506148 ; base de 298 damos verifies.
+sig=d8043500932acac33bf284bedfd97422cc1132917fdbaaed51fe62177f4c4ec4c4751be8a77b13ad127d50f6b15a857057a58773da74fda5d050ab83bfce3300
