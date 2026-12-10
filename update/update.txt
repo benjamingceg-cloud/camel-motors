@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=138
-file=Camel_motors_v138.exe
-size=34068992
-blake2b=515272a163328f193eacdafefc047913e21acd19607b41c766eacc38329ed09dd20e472df114c9868fd3f0b015caed7452b1a9e866dad77227b16baf370c8324
-notes=v138 : cartes EGR des BMW EDC16 et des listes EDC17 affichees dans le bon sens ; nouvelle liste verifiee BMW EDC16C31 1037361876 (37 cartes) ; calculateurs sans damos (ex. Mercedes EDC17CP01) : les tables vides ou de correction ne sont plus rangees en cartes principales.
-sig=a94b42e71db9c1672aa71d66abbe9fbc8163c3f5e6fab9b217fb1c5c19e1f1cebb83e8c76110462df22670695cd8a22667663f4db4d35d27e8324d181e7bee0a
+version=139
+file=Camel_motors_v139.exe
+size=34092544
+blake2b=16099d5daa495c64813d641b6f5b55b36fa82e9ac0666b810ac283a20f9909efeb67ab92296caa07e766860e0936ec0dec44e312f0da957b26d219f69da9c636
+notes=v139 : 6 nouvelles listes BMW EDC16 verifiees (1037361861, 361876, 381341, 387658, 500774) ; BMW EDC16 : limiteur de couple 25 points et limiteurs de boite nommes, nouveau reperage des cartes par leurs voisines ; cartes mal placees d'apres un autre logiciel sorties des cartes principales.
+sig=2a00caa85f75aeb908bb0b32cd1e6973cfd1a9fb7c7a39fc4ef6e3d7ab3f7eee725f6c310b298bc234bfe9ca1698c52bdb74ad0044aadd369e37cf873068590f
