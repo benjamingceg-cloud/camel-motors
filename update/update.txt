@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=131
-file=Camel_motors_v131.exe
-size=31398400
-blake2b=3ad74b2ae55471bef61fff639d5c45a0772be2f8083638dc37ba6dc5e17df1625f8d3b2096a99ea75fb87a5d809ba9b58ee8874d63e9a51499046502adcca8c7
-notes=v131 : mises a jour verifiees au demarrage puis toutes les 30 minutes (plus de mise a jour ratee) ; damos ranges par familles ; switches Bosch relies aux Solutions sur MED17, MEVD17 et MED9 ; Peugeot 206 1.4 HDi ; listes BMW 1037381341 et Audi 1037506148.
-sig=1b8c3ef5334dc01b5f02ed471026daab43c56f14fdcfe8bc7fd228a3b1ef0e25d87ab1a78e2d9d08e45d8f828740eca8803a9bd031e4ffd810984fc5c9122e05
+version=134
+file=Camel_motors_v134.exe
+size=33607680
+blake2b=11e6b0959b59004fb9f549e38cac1ad854e02f6b2d91718a55f860a9624125b5b67cfc44502531982a66a2f5c7ef6027a281d96c6f0147aba723cb8c0a41eb32
+notes=v134 : 51 calculateurs ; 42 listes de maps principales verifiees (BMW EDC16C31/C35, BMW EDC17 C06/C41/C50/C56/CP02/CP09/CP45, Mini, VW C74/C64/U34, Seat U05, Audi CP44, Opel C59) ; reconnaissance par ressemblance pour les logiciels absents de la base ; damos cousins par famille ; fenetre Base avec filtres Marque / Modele ; BMW 320d E46 256 Ko reconnu ; damos Opel EDC16C9.
+sig=14527f7187cd64e0261e75071c0ff9be2c49c139e85e50dfa09c26345cc9cfa5cbc3a8ad64a71b2e3ca84c1f0973592c62e60a607d3ccd0731eedd9f5536f606
