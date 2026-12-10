@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=137
-file=Camel_motors_v137.exe
-size=34065408
-blake2b=0ce710f590fb3447d39384709fd94da08c89360d18e66a1b635f726d23bb11cbcc291e798397e437ce3d5d5cb775dc3b8ccc3afbb9a2d2f8c234bdbefb1b8c62
-notes=v137 : 10 nouvelles listes de maps verifiees (BMW 320d E90 CP02, 120d, 3.0d DDE6.0, EDC16C31 1037351788, VW Tiguan CP14, VW 1.9 TDI EDC16U1, Alfa 147 EDC16C39, Audi A5 3.0 TDI CP44, Peugeot 1.6 HDi EDC16C34) ; BMW EDC16 : limiteurs de couple et de boite retrouves, maps decalees d'un octet recalees ; VAG EDC16U34 en lecture 512 Ko ; lectures en double (Golf 7 12 Mo, C41 8 Mo) ; codes defauts OFF/ON BMW 320d F30 ; recherche de maps (plusieurs mots, dossier, taille) ; Comparer avec un fichier : export PDF.
-sig=74f4470204d7b7ee4dab2ff6c3f17d21ac68fd21928a207e1a3f11c18c18b37ea4069d3bbe151dd1b6b5f4cb05a3e17424cda11406403543e437e81d092df60b
+version=138
+file=Camel_motors_v138.exe
+size=34068992
+blake2b=515272a163328f193eacdafefc047913e21acd19607b41c766eacc38329ed09dd20e472df114c9868fd3f0b015caed7452b1a9e866dad77227b16baf370c8324
+notes=v138 : cartes EGR des BMW EDC16 et des listes EDC17 affichees dans le bon sens ; nouvelle liste verifiee BMW EDC16C31 1037361876 (37 cartes) ; calculateurs sans damos (ex. Mercedes EDC17CP01) : les tables vides ou de correction ne sont plus rangees en cartes principales.
+sig=a94b42e71db9c1672aa71d66abbe9fbc8163c3f5e6fab9b217fb1c5c19e1f1cebb83e8c76110462df22670695cd8a22667663f4db4d35d27e8324d181e7bee0a
