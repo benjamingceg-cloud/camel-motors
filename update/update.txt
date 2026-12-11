@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=139
-file=Camel_motors_v139.exe
-size=34092544
-blake2b=16099d5daa495c64813d641b6f5b55b36fa82e9ac0666b810ac283a20f9909efeb67ab92296caa07e766860e0936ec0dec44e312f0da957b26d219f69da9c636
-notes=v139 : 6 nouvelles listes BMW EDC16 verifiees (1037361861, 361876, 381341, 387658, 500774) ; BMW EDC16 : limiteur de couple 25 points et limiteurs de boite nommes, nouveau reperage des cartes par leurs voisines ; cartes mal placees d'apres un autre logiciel sorties des cartes principales.
-sig=2a00caa85f75aeb908bb0b32cd1e6973cfd1a9fb7c7a39fc4ef6e3d7ab3f7eee725f6c310b298bc234bfe9ca1698c52bdb74ad0044aadd369e37cf873068590f
+version=141
+file=Camel_motors_v141.exe
+size=34579456
+blake2b=66541a6bd411829b917864896ab01260fa4eb3d66777d3296eac63026e4d9d9a3aa67afba217e7772b301ad60c7a0c01dcd5a48ddefcb7bd18517a1ab57c9a3e
+notes=v141 : ME7.5 cartes retrouvees par le code du programme ; BMW essence N55 / S63 et N54 (MSD81) avec definitions publiques ; EDC17C66 Mercedes, EDC17CP42 Land Rover, lectures 2 Mo + 2 Ko et 2,5 Mo, EDC16 T5 512 Ko reconnus ; cartes 16 bits EDC17 recalees (SVRL) ; damos d'un autre logiciel place entre deux voisines sures (SID208, EDC17, MED17) ; limiteurs dans les dossiers principaux. Verifie sur 236 paires ori + stage.
+sig=41750cc6d53c462771347d467a1e965c4d19a3e6f53468a4a66e133f6f33fd0edc103e8c63bade3a88b92fe98ddcb233aaf815927ea702c554060931b393f20a
