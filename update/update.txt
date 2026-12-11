@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=142
-file=Camel_motors_v142.exe
-size=34780672
-blake2b=6c7841c5f1e29a772d898bfba5ae2a7aa61bdb4762fb4f430c3552a9d2f72fc66782d03b589348afedb4ea4c782c04e29f16073e78b61f30c141e8e77cd4fa6c
-notes=v142 : cartes Stage 1 reperees sur 68 logiciels EDC17 / MED17 de plus (tirees des paires ori + stage) ; MED9 : plus de cartes nommees (air max, pression de base turbo...) ; Renault EDC15 dCi 512 / 256 Ko reconnu par la structure des cartes ; Delphi DCM6.2C PSA avec son damos ; PCR2.1 reconnu. Verifie sur 467 paires ori + stage.
-sig=849a3fb29afd13ddc61c446ceec82e3c985f6ea99f425ce068c3ddda8c5b454bf4c3e608be5d8df05b0b439087b77a8be01c2a0d05e30e2b17f66f538ea3ae03
+version=146
+file=Camel_motors_v146.exe
+size=35852288
+blake2b=aaaaafa1718ea52a1053b6c83220a9b3ad45663fda20151657178a529a5db644c5b8dbe33f3ed7a8c2b9401a8aff12ae5b1bef4b5c5bed05bf483f308478c032
+notes=v146 : Outils > Transferer un Stage (origine + Stage d'une autre voiture, cartes recalculees sur les axes de ton fichier, a appliquer une par une) ; Outils > Apprendre de ce Stage (test) ; Comparer : bouton Compare / Mon fichier et les deux valeurs au survol ; ME7.5 : KRKTE, NMAX, LDRXN / LDRXNZK retrouvees par leur structure ; Live Tracing : ME7 logger au cable KKL (test) ; fichiers non reconnus (Renault Delphi...) : cartes trouvees par leur forme ; Simos 18 / Simos16 / DSG DQ250 ; filigrane Camel_motors. Reperage des zones Stage : 56 % -> 65 % sur 467 paires.
+sig=8899ebe4ea3ff017838e626928072b07578f9b1936ceccb3030ca16271731bc141fb6c195ba9935183ee42c6fea813e1270d939740e3bcca7f01d828f320ea0a
