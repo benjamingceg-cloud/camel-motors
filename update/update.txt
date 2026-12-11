@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=146
-file=Camel_motors_v146.exe
-size=35852288
-blake2b=aaaaafa1718ea52a1053b6c83220a9b3ad45663fda20151657178a529a5db644c5b8dbe33f3ed7a8c2b9401a8aff12ae5b1bef4b5c5bed05bf483f308478c032
-notes=v146 : Outils > Transferer un Stage (origine + Stage d'une autre voiture, cartes recalculees sur les axes de ton fichier, a appliquer une par une) ; Outils > Apprendre de ce Stage (test) ; Comparer : bouton Compare / Mon fichier et les deux valeurs au survol ; ME7.5 : KRKTE, NMAX, LDRXN / LDRXNZK retrouvees par leur structure ; Live Tracing : ME7 logger au cable KKL (test) ; fichiers non reconnus (Renault Delphi...) : cartes trouvees par leur forme ; Simos 18 / Simos16 / DSG DQ250 ; filigrane Camel_motors. Reperage des zones Stage : 56 % -> 65 % sur 467 paires.
-sig=8899ebe4ea3ff017838e626928072b07578f9b1936ceccb3030ca16271731bc141fb6c195ba9935183ee42c6fea813e1270d939740e3bcca7f01d828f320ea0a
+version=148
+file=Camel_motors_v148.exe
+size=36083712
+blake2b=01b0ac2576a60b500fbcab3ec59f9ee1cff9e60048d52a049ea66a5821ad36560acb0435d23ccb35c3b0565cd73cb2e10a007861b1d984f2045d4f7be8d82758
+notes=v148 : Solutions > Stage 1 et Retour origine quand le fichier est dans la base Camel (72 Stage, cartes nommees seulement ; DPF / EGR, immo, VIN, code jamais touches) - en test : tout le monde peut appliquer et regarder, l'export du fichier est bloque pour l'instant ; numero de logiciel 1037 lu sur les EDC17 / MED17 ; Renault EDC16C3 sous son nom ; hexdump : barre d'apercu avec les cartes en orange, le vide en bleu fonce ; Outils > Transferer un Stage ; Comparer : deux valeurs cote a cote ; ME7 logger (test).
+sig=42c7cb9767ee230d2dce326762eafbade98e3cbd15366260ee0cceaba3030510f1a9f8992d46c564653a81fd07363112c08f886d9b2d492088c43b4782b51207
