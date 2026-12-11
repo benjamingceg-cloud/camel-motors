@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=141
-file=Camel_motors_v141.exe
-size=34579456
-blake2b=66541a6bd411829b917864896ab01260fa4eb3d66777d3296eac63026e4d9d9a3aa67afba217e7772b301ad60c7a0c01dcd5a48ddefcb7bd18517a1ab57c9a3e
-notes=v141 : ME7.5 cartes retrouvees par le code du programme ; BMW essence N55 / S63 et N54 (MSD81) avec definitions publiques ; EDC17C66 Mercedes, EDC17CP42 Land Rover, lectures 2 Mo + 2 Ko et 2,5 Mo, EDC16 T5 512 Ko reconnus ; cartes 16 bits EDC17 recalees (SVRL) ; damos d'un autre logiciel place entre deux voisines sures (SID208, EDC17, MED17) ; limiteurs dans les dossiers principaux. Verifie sur 236 paires ori + stage.
-sig=41750cc6d53c462771347d467a1e965c4d19a3e6f53468a4a66e133f6f33fd0edc103e8c63bade3a88b92fe98ddcb233aaf815927ea702c554060931b393f20a
+version=142
+file=Camel_motors_v142.exe
+size=34780672
+blake2b=6c7841c5f1e29a772d898bfba5ae2a7aa61bdb4762fb4f430c3552a9d2f72fc66782d03b589348afedb4ea4c782c04e29f16073e78b61f30c141e8e77cd4fa6c
+notes=v142 : cartes Stage 1 reperees sur 68 logiciels EDC17 / MED17 de plus (tirees des paires ori + stage) ; MED9 : plus de cartes nommees (air max, pression de base turbo...) ; Renault EDC15 dCi 512 / 256 Ko reconnu par la structure des cartes ; Delphi DCM6.2C PSA avec son damos ; PCR2.1 reconnu. Verifie sur 467 paires ori + stage.
+sig=849a3fb29afd13ddc61c446ceec82e3c985f6ea99f425ce068c3ddda8c5b454bf4c3e608be5d8df05b0b439087b77a8be01c2a0d05e30e2b17f66f538ea3ae03
