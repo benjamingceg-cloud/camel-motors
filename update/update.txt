@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=148
-file=Camel_motors_v148.exe
-size=36083712
-blake2b=01b0ac2576a60b500fbcab3ec59f9ee1cff9e60048d52a049ea66a5821ad36560acb0435d23ccb35c3b0565cd73cb2e10a007861b1d984f2045d4f7be8d82758
-notes=v148 : Solutions > Stage 1 et Retour origine quand le fichier est dans la base Camel (72 Stage, cartes nommees seulement ; DPF / EGR, immo, VIN, code jamais touches) - en test : tout le monde peut appliquer et regarder, l'export du fichier est bloque pour l'instant ; numero de logiciel 1037 lu sur les EDC17 / MED17 ; Renault EDC16C3 sous son nom ; hexdump : barre d'apercu avec les cartes en orange, le vide en bleu fonce ; Outils > Transferer un Stage ; Comparer : deux valeurs cote a cote ; ME7 logger (test).
-sig=42c7cb9767ee230d2dce326762eafbade98e3cbd15366260ee0cceaba3030510f1a9f8992d46c564653a81fd07363112c08f886d9b2d492088c43b4782b51207
+version=152
+file=Camel_motors_v152.exe
+size=36639744
+blake2b=f6b691bc03fd70702ecdc80930b38d1016f1b0451cdcbee3fa01b14cc3d716ad90e08a8f44f401bd031c0f15ea53d1d7d9b9821eb136f6e0e3c8f3b3f33f23a6
+notes=v152 : Mercedes CDI EDC16 - 9 listes EDCMaster (E 220, C 220 x3, CLK 220 x2, B 180, Vito, 320 CDI) avec Map Sensor, Torque Limiter IQ et Gear Limiter ; VW Caddy 2.0 TDI EDC17C46 et 1.9 TDI EDC16U34 (x4), listes 512 Ko toutes appliquees ; Mercedes 256 / 436 / 448 Ko reconnus, CR40 / CRAx plus en BMW ; Delphi CRD2/CRD3 reconnus ; MED9.1 21 maps ; voiture exacte (279 logiciels) ; base de Stage 126 Stage (export toujours bloque hors Labo).
+sig=c7acdff2d3bcda027316155a8c5c4050e4af33078e407b2469b8e3f6ace821deb719fc7b21cd861994cbd7fa956fc8efe814660177ffcf201361fa3d2b99bc01
