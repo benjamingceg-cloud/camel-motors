@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=153
-file=Camel_motors_v153.exe
-size=37363712
-blake2b=36be89a6189107d7c62ef829839646b6464655ee44f23627ae0c27238b46a683517ab8e735d11bc6aecd1557874d1498151fe7a1284f410867278b316bdcd2d8
-notes=v153 : base de Stage 355 Stage (avant 126) tiree de 1270 paires ori / Stage 1 (Mercedes EDC16, VAG EDC16, BMW EDC17, ME7.5) ; Mercedes CDI EDC16 19 listes de plus (E 220, E 270, E 280, Vito, C 220, CLK), 4 Vito W639 decales retrouves, Map Sensor ajoute ; MED9.1 2.0 TFSI : meme logiciel que le 387570 = liste Speedweaver (jusqu a 82 % du Stage) ; listes retrouvees par structure decalee (E 320, Sprinter, Caddy, BMW) ; 165 listes, 11 043 maps (export toujours bloque hors Labo).
-sig=e2885bf450cc2515b7cfa82c348268dc3bfb905270fa5ebaff3e847bba636f7fb39b6e3a5fdce70e66a730f069ddaab79d8e5837c836eebad80a4a165430bc0e
+version=154
+file=Camel_motors_v154.exe
+size=37500928
+blake2b=cdfe49365f3e9b72ffb6476f8a0c058348771657b6c2345a285d84b0c86016d71edede0d9d99294674fb314e0b560fd48bba3b071c6d475c7f6c706079e5e151
+notes=v154 : 24 listes EDC17/EDC16 de plus (189 listes, 12796 maps), Map Sensor, SVRL BMW renomme Torque limiter, compteur Stage a l accueil
+sig=7cb94e36071e598ff99031e3616e16019d87a6e2d606fdaa52e7102626e1bf494c5b3a11723a36b20fd3565e9559b2cc99c9250e022a6a863e5ad40ec512480e
