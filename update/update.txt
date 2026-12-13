@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=152
-file=Camel_motors_v152.exe
-size=36639744
-blake2b=f6b691bc03fd70702ecdc80930b38d1016f1b0451cdcbee3fa01b14cc3d716ad90e08a8f44f401bd031c0f15ea53d1d7d9b9821eb136f6e0e3c8f3b3f33f23a6
-notes=v152 : Mercedes CDI EDC16 - 9 listes EDCMaster (E 220, C 220 x3, CLK 220 x2, B 180, Vito, 320 CDI) avec Map Sensor, Torque Limiter IQ et Gear Limiter ; VW Caddy 2.0 TDI EDC17C46 et 1.9 TDI EDC16U34 (x4), listes 512 Ko toutes appliquees ; Mercedes 256 / 436 / 448 Ko reconnus, CR40 / CRAx plus en BMW ; Delphi CRD2/CRD3 reconnus ; MED9.1 21 maps ; voiture exacte (279 logiciels) ; base de Stage 126 Stage (export toujours bloque hors Labo).
-sig=c7acdff2d3bcda027316155a8c5c4050e4af33078e407b2469b8e3f6ace821deb719fc7b21cd861994cbd7fa956fc8efe814660177ffcf201361fa3d2b99bc01
+version=153
+file=Camel_motors_v153.exe
+size=37363712
+blake2b=36be89a6189107d7c62ef829839646b6464655ee44f23627ae0c27238b46a683517ab8e735d11bc6aecd1557874d1498151fe7a1284f410867278b316bdcd2d8
+notes=v153 : base de Stage 355 Stage (avant 126) tiree de 1270 paires ori / Stage 1 (Mercedes EDC16, VAG EDC16, BMW EDC17, ME7.5) ; Mercedes CDI EDC16 19 listes de plus (E 220, E 270, E 280, Vito, C 220, CLK), 4 Vito W639 decales retrouves, Map Sensor ajoute ; MED9.1 2.0 TFSI : meme logiciel que le 387570 = liste Speedweaver (jusqu a 82 % du Stage) ; listes retrouvees par structure decalee (E 320, Sprinter, Caddy, BMW) ; 165 listes, 11 043 maps (export toujours bloque hors Labo).
+sig=e2885bf450cc2515b7cfa82c348268dc3bfb905270fa5ebaff3e847bba636f7fb39b6e3a5fdce70e66a730f069ddaab79d8e5837c836eebad80a4a165430bc0e
