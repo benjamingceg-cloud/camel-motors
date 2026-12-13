@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=154
-file=Camel_motors_v154.exe
-size=37500928
-blake2b=cdfe49365f3e9b72ffb6476f8a0c058348771657b6c2345a285d84b0c86016d71edede0d9d99294674fb314e0b560fd48bba3b071c6d475c7f6c706079e5e151
-notes=v154 : 24 listes EDC17/EDC16 de plus (189 listes, 12796 maps), Map Sensor, SVRL BMW renomme Torque limiter, compteur Stage a l accueil
-sig=7cb94e36071e598ff99031e3616e16019d87a6e2d606fdaa52e7102626e1bf494c5b3a11723a36b20fd3565e9559b2cc99c9250e022a6a863e5ad40ec512480e
+version=155
+file=Camel_motors_v155.exe
+size=37574144
+blake2b=1d3c1ad06c22a62398f3cc48e5e85677375481fc86d5c35ec902a1bd4b89b78717b599c97231f9d2623821540053e329c31642ca5180a09b6491fd1f843f35ee
+notes=v155 : code moteur lu dans le fichier (VAG EDC17), Audi A4/A5 3.0 TDI CAPA EDC17CP04 (97 maps), damos Audi RS6 MED9.1 V10, MED9.1 2,5 Mo reconnus ; 353 damos, 190 listes
+sig=70b4c898469ffe2839df785784d36620d6c85a49aa151be554e71a6c7f132fdbf4ab1a7558171ff1a3b3070c909e5ad142dff1a5d54028cc05d13eb57d8ea707
