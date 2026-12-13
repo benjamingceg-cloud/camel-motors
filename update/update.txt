@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=155
-file=Camel_motors_v155.exe
-size=37574144
-blake2b=1d3c1ad06c22a62398f3cc48e5e85677375481fc86d5c35ec902a1bd4b89b78717b599c97231f9d2623821540053e329c31642ca5180a09b6491fd1f843f35ee
-notes=v155 : code moteur lu dans le fichier (VAG EDC17), Audi A4/A5 3.0 TDI CAPA EDC17CP04 (97 maps), damos Audi RS6 MED9.1 V10, MED9.1 2,5 Mo reconnus ; 353 damos, 190 listes
-sig=70b4c898469ffe2839df785784d36620d6c85a49aa151be554e71a6c7f132fdbf4ab1a7558171ff1a3b3070c909e5ad142dff1a5d54028cc05d13eb57d8ea707
+version=156
+file=Camel_motors_v156.exe
+size=37745664
+blake2b=62e2ec09955a57d449f40a1a2c24bfc41c5e672e7e0be8a98e2728774a994657082b73f3e5248ffe9e80568fcec70c4255c176b0b20aedc3c9e13e7343598e1b
+notes=v156 : correction du gel du choix de dossier, 23 listes EDC17 de plus (Exeo, Passat, Scirocco, Octavia, Transporter T5 BiTDI), Map Sensor 10 points, damos Mercedes A45 ; 354 damos, 213 listes, 14631 maps
+sig=3fba0856ab93239067d298d51ef55fef6dab2ebc03284b47c52a8b93d7292419095887eed4e12ac20c814183c06d3e761b0d1cb284c57cf8ffa6fbc008889606
