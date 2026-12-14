@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=158
-file=Camel_motors_v158.exe
-size=58229760
-blake2b=d23667e0ecd1c10faa54ed0ec74113757ab7e4bce99e8ae359725d90d1b242e4d072f18f4ca08d6f4419ed0d67b53c2b54da76a3dad25cdf398a484df8e1e569
-notes=v158 : tous les Bosch ME7 reconnus (ME7.1, ME7.1.1, ME7.5.10/.20/.30, MED7 : Golf R32, V5, VR6), lectures BMW EDC16 de 2031616 octets reconnues, damos Audi/VW 3.0 TDI V6 (B8, C7, D4, Touareg 7P), TT RS, RS6 4.2, 2.7 biturbo, VR6 ; 774 damos, 221 listes, 14851 maps
-sig=842c85ae8c584bb08a26c468c7e1b678a4028964008558cede7757a68bcb83a64e12188cfb055045c5968316d28b1633bf44617f9ce989aa0215d1c023222b03
+version=159
+file=Camel_motors_v159.exe
+size=59465216
+blake2b=767d1fba6efdbfbd593b0418726d6ca72d59f5e1aaf8ba8959d5f730e394015de67338c8748dd732267f152410e1439d2e2f9c5179c9ad3ea7f1d0b4a530df88
+notes=v159 : 22 damos de plus, chacun verifie sur son fichier : EDC17 Audi A4/A5 2.0 TDI, Crafter/Amarok 2.0 TDI, projets VAG CP14/CP24/CP44 (P598, P628, P804, P859, P930) ; essence TT RS 2.5 TFSI, 3.6 VR6 FSI, 5.2 V10 FSI, 2.5 R5, allroad 2.7 biturbo, W12 6.0, Cayenne V6, Opel Astra 2.0 Turbo, Ferrari 360 ; 796 damos, 221 listes, 14851 maps
+sig=9ade89cd9fc8d1edff13a91b49ef5110a4751b14e63b1368eaffaa65a642975e4bce02a52f2c17ead8f6389d4023eadac2be7902e5f33ff6bca557d529afa109
