@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=157
-file=Camel_motors_v157.exe
-size=58998784
-blake2b=88a960315551d63b19e9179660d9555a967afd6bcb8a070d03b68b2d40dafd2aa19a0c14fb5e27f26ce707638c9f2d03320fa25c55f88ef10a354ef15b94f88d
-notes=v157 : 440 damos de plus (794 : VAG EDC16 U1/U31/U34/CP34, EDC17 CP14/CP20/C46/CP44/C54, ME7, MED9, MED17), EDC16 VAG 800 a 1300 maps par fichier, maps de Stage en haut pour les diesel, 8 listes PSA/Ford EDC16C34 ; 794 damos, 221 listes, 14851 maps
-sig=45b321dabc23531941c6001dd58c583bd34e7aafcae72fe1fb8adec543e414048f1229bd71cfade0e36a7ea37ac3201de380b1b8fe0c5cc426b10d53bdeba901
+version=158
+file=Camel_motors_v158.exe
+size=58229760
+blake2b=d23667e0ecd1c10faa54ed0ec74113757ab7e4bce99e8ae359725d90d1b242e4d072f18f4ca08d6f4419ed0d67b53c2b54da76a3dad25cdf398a484df8e1e569
+notes=v158 : tous les Bosch ME7 reconnus (ME7.1, ME7.1.1, ME7.5.10/.20/.30, MED7 : Golf R32, V5, VR6), lectures BMW EDC16 de 2031616 octets reconnues, damos Audi/VW 3.0 TDI V6 (B8, C7, D4, Touareg 7P), TT RS, RS6 4.2, 2.7 biturbo, VR6 ; 774 damos, 221 listes, 14851 maps
+sig=842c85ae8c584bb08a26c468c7e1b678a4028964008558cede7757a68bcb83a64e12188cfb055045c5968316d28b1633bf44617f9ce989aa0215d1c023222b03
