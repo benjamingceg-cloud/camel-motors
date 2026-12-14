@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=156
-file=Camel_motors_v156.exe
-size=37745664
-blake2b=62e2ec09955a57d449f40a1a2c24bfc41c5e672e7e0be8a98e2728774a994657082b73f3e5248ffe9e80568fcec70c4255c176b0b20aedc3c9e13e7343598e1b
-notes=v156 : correction du gel du choix de dossier, 23 listes EDC17 de plus (Exeo, Passat, Scirocco, Octavia, Transporter T5 BiTDI), Map Sensor 10 points, damos Mercedes A45 ; 354 damos, 213 listes, 14631 maps
-sig=3fba0856ab93239067d298d51ef55fef6dab2ebc03284b47c52a8b93d7292419095887eed4e12ac20c814183c06d3e761b0d1cb284c57cf8ffa6fbc008889606
+version=157
+file=Camel_motors_v157.exe
+size=58998784
+blake2b=88a960315551d63b19e9179660d9555a967afd6bcb8a070d03b68b2d40dafd2aa19a0c14fb5e27f26ce707638c9f2d03320fa25c55f88ef10a354ef15b94f88d
+notes=v157 : 440 damos de plus (794 : VAG EDC16 U1/U31/U34/CP34, EDC17 CP14/CP20/C46/CP44/C54, ME7, MED9, MED17), EDC16 VAG 800 a 1300 maps par fichier, maps de Stage en haut pour les diesel, 8 listes PSA/Ford EDC16C34 ; 794 damos, 221 listes, 14851 maps
+sig=45b321dabc23531941c6001dd58c583bd34e7aafcae72fe1fb8adec543e414048f1229bd71cfade0e36a7ea37ac3201de380b1b8fe0c5cc426b10d53bdeba901
