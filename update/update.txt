@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=159
-file=Camel_motors_v159.exe
-size=59465216
-blake2b=767d1fba6efdbfbd593b0418726d6ca72d59f5e1aaf8ba8959d5f730e394015de67338c8748dd732267f152410e1439d2e2f9c5179c9ad3ea7f1d0b4a530df88
-notes=v159 : 22 damos de plus, chacun verifie sur son fichier : EDC17 Audi A4/A5 2.0 TDI, Crafter/Amarok 2.0 TDI, projets VAG CP14/CP24/CP44 (P598, P628, P804, P859, P930) ; essence TT RS 2.5 TFSI, 3.6 VR6 FSI, 5.2 V10 FSI, 2.5 R5, allroad 2.7 biturbo, W12 6.0, Cayenne V6, Opel Astra 2.0 Turbo, Ferrari 360 ; 796 damos, 221 listes, 14851 maps
-sig=9ade89cd9fc8d1edff13a91b49ef5110a4751b14e63b1368eaffaa65a642975e4bce02a52f2c17ead8f6389d4023eadac2be7902e5f33ff6bca557d529afa109
+version=160
+file=Camel_motors_v160.exe
+size=60032000
+blake2b=be8531e55b472bd87cacc285f702038d70125493ae5da77f3fd3be5d97d299abe3eba6976e8d2c7f599fda86e105190feda47850f7ccdbc7b65f446afb321182
+notes=v160 : 31 damos de plus verifies sur leur fichier (Mercedes, Smart, Opel, PSA, Mini, BMW 120d/3.0d/740d, Jeep, Land Rover, Honda, VAG EDC15/EDC16) ; 21 listes EDCMaster (Alfa 147/159/Brera, Fiat Punto, Opel Astra/Vectra, Saab, Chevrolet, Ford Focus, Mercedes, Volvo D5, BMW X5/120d/740d) ; identification PSA HDi, Renault dCi, Fiat JTD, Opel DTI, Smart, Volvo D5 et 2.5 TDI, Alfa EDC16C8, camions Temic ; 827 damos, 242 listes, 15947 maps
+sig=ca667a65350ad4c30ab654a89299811e8fbbea4f88241867d3a957e23f9edfa15a4cf6242358b4b836069e4f301c9e8794bef8670900b7381af3cce9e6875104
