@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=168
-file=Camel_motors_v168.exe
-size=63161344
-blake2b=70103df64de7a766f41d4536da351affdb73e96fd65b62d18570e0a8551705884f8d856cbb822e9a71360f8d37f15db20fc01c869de1ab37d7ec4a88a88a0866
-notes=v168 : BMW EDC15C (330d, 530d, 525d, 730d, X5) maps en francais, selecteurs, SVRL, SVBL, VMAX, pression rail, limiteurs de couple ; BMW EDC16 selecteurs ; mise a jour plus legere (63 Mo) qui s installe aussi depuis les anciennes versions ; version publique
-sig=47065a21450103cf96fd1ca52e9ebe4530afe1684a6268cbb053a5e6937e9c77ed5eb6a65c222ae25415746c664c107491728856e03daa2143f31de213911a0f
+version=169
+file=Camel_motors_v169.exe
+size=63171072
+blake2b=ac35739b2e2217c8e38930211658814bd62761b1ec76abca59bc4ed1aa7065ca1be1f38a370b0bfbc9e817629ca2017658263ca57f41226fb7151fd694ecf095
+notes=v169 : Outils - Acronymes de maps (86 000 acronymes des damos avec description) ; nouvelles bases telechargees en arriere-plan ; BMW EDC15C : SVRL et noms francais (pilote, demarrage, PID rail) ; dossier Selecteur ON/OFF en bleu clair ; version publique
+sig=75e346c70cb46e152045781eb4ce9bcfc9a6c18a1e9e3404df04c83a8ec8397ed5925788375fda1ef9aef81d4d259d552e1b10c189dc1e8c9c61d008afd3870f
