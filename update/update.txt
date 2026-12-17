@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=167
-file=Camel_motors_v167.exe
-size=83523072
-blake2b=9abe7f7cc4b1efea161a116d7e70e3b57f2c0378b7733368cd6dd15d19a8becfaf88b4afa281c7cfbd4f7bb4fbe8b3cfb0070ddcd757494ca2cdaa3ddcc53ffa
-notes=v167 : BMW EDC16 (C31/C35/CP35) dossier Selecteur ON/OFF (switch debitmetre, ASR/MSR) et valeurs SVRL, SVBL, VMAX, seuil IQ maxi, limiteur pression rail ; EDC15 VAG selecteurs complets sur Bora/Golf PD ; dossier Selecteur en orange ; version publique
-sig=3781519ee2cbf9eb858325ed863399fab5c1511a892a5e28457463360b66bc3c8740b17e95d301120ada4ea9d45ad91810fa997c300da9206d53405bf0416b00
+version=168
+file=Camel_motors_v168.exe
+size=63161344
+blake2b=70103df64de7a766f41d4536da351affdb73e96fd65b62d18570e0a8551705884f8d856cbb822e9a71360f8d37f15db20fc01c869de1ab37d7ec4a88a88a0866
+notes=v168 : BMW EDC15C (330d, 530d, 525d, 730d, X5) maps en francais, selecteurs, SVRL, SVBL, VMAX, pression rail, limiteurs de couple ; BMW EDC16 selecteurs ; mise a jour plus legere (63 Mo) qui s installe aussi depuis les anciennes versions ; version publique
+sig=47065a21450103cf96fd1ca52e9ebe4530afe1684a6268cbb053a5e6937e9c77ed5eb6a65c222ae25415746c664c107491728856e03daa2143f31de213911a0f
