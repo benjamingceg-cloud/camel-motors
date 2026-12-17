@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=169
-file=Camel_motors_v169.exe
-size=63171072
-blake2b=ac35739b2e2217c8e38930211658814bd62761b1ec76abca59bc4ed1aa7065ca1be1f38a370b0bfbc9e817629ca2017658263ca57f41226fb7151fd694ecf095
-notes=v169 : Outils - Acronymes de maps (86 000 acronymes des damos avec description) ; nouvelles bases telechargees en arriere-plan ; BMW EDC15C : SVRL et noms francais (pilote, demarrage, PID rail) ; dossier Selecteur ON/OFF en bleu clair ; version publique
-sig=75e346c70cb46e152045781eb4ce9bcfc9a6c18a1e9e3404df04c83a8ec8397ed5925788375fda1ef9aef81d4d259d552e1b10c189dc1e8c9c61d008afd3870f
+version=170
+file=Camel_motors_v170.exe
+size=62915072
+blake2b=10a7118ed242de3c4c94095afbb9c804a07a0fbb8e11d8f9539ef5d3998890a218f01054ee0355a60fb6a8b96bde1f9fe36fade8f04c23237c8cfbad8cc0d02f
+notes=v170 : dossier Selecteur ON/OFF complet (ME7.5, EDC15 VAG, BMW EDC16, BMW EDC15C) ; BMW EDC16 : SVBL, SVRL, VMAX, IQ maxi, rail, N75 ; BMW EDC15C : maps en francais, limiteurs de couple, pression rail ; identification EDC15 256 Ko (V6 2.5 TDI, R5) ; Acronymes de maps ; bases en arriere-plan ; version publique
+sig=ad43d1f21fd3053bdd84b7f7f7a327465be09fbbcc8d1b1197cc0c57d929ecc79d8c6107fe6a26feab2800212a3884d7d2168fb6d051419ddd353f0b4290450c
