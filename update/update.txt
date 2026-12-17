@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=161
-file=Camel_motors_v161.exe
-size=61148672
-blake2b=26bb4cbb87e03d1ff74c271e7590ccb2b055d29426eacf44738b38b221c4c03881db5c385bbf1b036dd1eede601ddd823748f00e918f7423c05939b8cfcce729
-notes=v161 : 603 damos de plus verifies sur leur fichier (VAG EDC15/EDC16/EDC17, Master EPROM, essence ME7/MED9/MED17, anciens DAM EDC15) ; identification Temic, Bosch EDC16/EDC17 lecture non standard, Delphi CRD, Visteon, Marelli MJD, Siemens VDO MSV70/MSV80 ; bouton Tout effacer sur l'accueil ; 1430 damos, 242 listes, 2,5 millions de maps
-sig=4e3a738ef8e4c908c7cbd0d2e0e52cc84e48b2ff02096a02bc1ec9a4f2d108a901569056126ecedeef005c7a0489da07cfa9866ae61dd0ceaf453f3c74c51301
+version=167
+file=Camel_motors_v167.exe
+size=83523072
+blake2b=9abe7f7cc4b1efea161a116d7e70e3b57f2c0378b7733368cd6dd15d19a8becfaf88b4afa281c7cfbd4f7bb4fbe8b3cfb0070ddcd757494ca2cdaa3ddcc53ffa
+notes=v167 : BMW EDC16 (C31/C35/CP35) dossier Selecteur ON/OFF (switch debitmetre, ASR/MSR) et valeurs SVRL, SVBL, VMAX, seuil IQ maxi, limiteur pression rail ; EDC15 VAG selecteurs complets sur Bora/Golf PD ; dossier Selecteur en orange ; version publique
+sig=3781519ee2cbf9eb858325ed863399fab5c1511a892a5e28457463360b66bc3c8740b17e95d301120ada4ea9d45ad91810fa997c300da9206d53405bf0416b00
