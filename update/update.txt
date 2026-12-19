@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=170
-file=Camel_motors_v170.exe
-size=62915072
-blake2b=10a7118ed242de3c4c94095afbb9c804a07a0fbb8e11d8f9539ef5d3998890a218f01054ee0355a60fb6a8b96bde1f9fe36fade8f04c23237c8cfbad8cc0d02f
-notes=v170 : dossier Selecteur ON/OFF complet (ME7.5, EDC15 VAG, BMW EDC16, BMW EDC15C) ; BMW EDC16 : SVBL, SVRL, VMAX, IQ maxi, rail, N75 ; BMW EDC15C : maps en francais, limiteurs de couple, pression rail ; identification EDC15 256 Ko (V6 2.5 TDI, R5) ; Acronymes de maps ; bases en arriere-plan ; version publique
-sig=ad43d1f21fd3053bdd84b7f7f7a327465be09fbbcc8d1b1197cc0c57d929ecc79d8c6107fe6a26feab2800212a3884d7d2168fb6d051419ddd353f0b4290450c
+version=172
+file=Camel_motors_v172.exe
+size=63099904
+blake2b=3e47f9c3cd1e6ba888c4904d073775bcca13696b14f4193971a18007753b98623b2c39756bcf873f224bfae581a90ea1f0dbaec04ed841083720cb9c2036410f
+notes=v172 : base DAMOS en ligne (2 321 logiciels et projets Bosch EDC17 / MED17, environ 2,8 millions de cartes) telechargee en arriere-plan dans AppData, l'exe ne grossit pas ; reconnaissance par numero de logiciel et par code projet Bosch ; la base ajoute seulement les cartes que le programme ne trouvait pas ; cartes Siemens SID rangees dans les bons dossiers ; version publique
+sig=378d88272869211885a1b14353387173ba6a33794e499e6fdbc6762e4aa60fa325e6b7d2640a5b7751a1db01038c42613d57f70659b4faaec067308e1ba93603
