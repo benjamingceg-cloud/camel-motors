@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=172
-file=Camel_motors_v172.exe
+version=173
+file=Camel_motors_v173.exe
 size=63099904
-blake2b=3e47f9c3cd1e6ba888c4904d073775bcca13696b14f4193971a18007753b98623b2c39756bcf873f224bfae581a90ea1f0dbaec04ed841083720cb9c2036410f
-notes=v172 : base DAMOS en ligne (2 321 logiciels et projets Bosch EDC17 / MED17, environ 2,8 millions de cartes) telechargee en arriere-plan dans AppData, l'exe ne grossit pas ; reconnaissance par numero de logiciel et par code projet Bosch ; la base ajoute seulement les cartes que le programme ne trouvait pas ; cartes Siemens SID rangees dans les bons dossiers ; version publique
-sig=378d88272869211885a1b14353387173ba6a33794e499e6fdbc6762e4aa60fa325e6b7d2640a5b7751a1db01038c42613d57f70659b4faaec067308e1ba93603
+blake2b=524121572344933d3ed8cd060f7906b39a7e92864fe82f70e2e976d27279b0da20ae1bbeff9f07bb926469c4bf4bd5923184965850ca819d3026b1fbee4056a3
+notes=v173 : base DAMOS en ligne agrandie a 2 996 logiciels et projets Bosch (EDC17, MED17, EDC16, MED9...) : zips et rar de la collection, projets WinOLS et mappacks convertis, A2L relies a des lectures ; listes EDC16 de nouveau actives sans toucher aux lectures VAG 512 Ko ; aucune carte perdue par rapport a la v171 sur 129 fichiers de test ; version publique
+sig=391f7f72ca8e7a6fd705071451a5c052056a57332e7bf057336aa4bac43656ecf5808a10c9751e553cf30cc6ead401f1658d15a62c4694649ef79cba34c62c0f
