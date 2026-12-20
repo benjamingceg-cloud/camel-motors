@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=174
-file=Camel_motors_v174.exe
-size=63107072
-blake2b=f737a32e9feb8ced682a58185b974a0b680b9b7cb3db4dd9ecc5e113a6c33bb9e364f98201c8dc09830893d9159867011867ed4dfee15e5f988928c05f21ee4b
-notes=v174 : base DAMOS en ligne portee a 5 919 entrees : calculateurs Siemens, Delphi, Marelli, Denso et vieux Bosch reconnus par l'empreinte du code (projets WinOLS), DAMOS .dam ME7 et EDC15 (131 logiciels), zones modifiees par un Stage 1 tirees des paires ori / Stage 1 (dossier a part) ; EDC17 / MED17 sans DAMOS exact : cartes du logiciel voisin si le fichier les confirme ; paquets telecharges en parallele ; le tableau de bord affiche la base en ligne ; aucune carte perdue sur 129 fichiers de test ; version publique
-sig=7df06f6b39b46ccd8567c67b3a6d22bc8fa84fc678b100bde9d22b7761c1454fb4dfa058cf3fcf1e54028e49046019d0f3e936fd16f920ee5c21b350a084f707
+version=175
+file=Camel_motors_v175.exe
+size=63108096
+blake2b=fe686bbd3959fb608356ee5ff5d56551c40e028c386733a76dd6aa21e6bcaa0a689a6cc092cbc8cc011a96310134098d3b1e63abe26ef02e57da4b107e4b38f0
+notes=v175 : un fichier dont le calculateur n'est pas identifie (Marelli, Delphi, Denso...) mais dont le logiciel est dans la base DAMOS en ligne s'ouvre maintenant avec ses cartes (avant : projet vide) ; le message de creation le dit ; version publique
+sig=13d4463930693ca873703ebf0a0448b2a80edadc7b215f973daa002d6447e41ce9c660ed1566e2d48239890e39f20f37c5643639ad8ff541011315378c465800
