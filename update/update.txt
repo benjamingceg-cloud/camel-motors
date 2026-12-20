@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=173
-file=Camel_motors_v173.exe
-size=63099904
-blake2b=524121572344933d3ed8cd060f7906b39a7e92864fe82f70e2e976d27279b0da20ae1bbeff9f07bb926469c4bf4bd5923184965850ca819d3026b1fbee4056a3
-notes=v173 : base DAMOS en ligne agrandie a 2 996 logiciels et projets Bosch (EDC17, MED17, EDC16, MED9...) : zips et rar de la collection, projets WinOLS et mappacks convertis, A2L relies a des lectures ; listes EDC16 de nouveau actives sans toucher aux lectures VAG 512 Ko ; aucune carte perdue par rapport a la v171 sur 129 fichiers de test ; version publique
-sig=391f7f72ca8e7a6fd705071451a5c052056a57332e7bf057336aa4bac43656ecf5808a10c9751e553cf30cc6ead401f1658d15a62c4694649ef79cba34c62c0f
+version=174
+file=Camel_motors_v174.exe
+size=63107072
+blake2b=f737a32e9feb8ced682a58185b974a0b680b9b7cb3db4dd9ecc5e113a6c33bb9e364f98201c8dc09830893d9159867011867ed4dfee15e5f988928c05f21ee4b
+notes=v174 : base DAMOS en ligne portee a 5 919 entrees : calculateurs Siemens, Delphi, Marelli, Denso et vieux Bosch reconnus par l'empreinte du code (projets WinOLS), DAMOS .dam ME7 et EDC15 (131 logiciels), zones modifiees par un Stage 1 tirees des paires ori / Stage 1 (dossier a part) ; EDC17 / MED17 sans DAMOS exact : cartes du logiciel voisin si le fichier les confirme ; paquets telecharges en parallele ; le tableau de bord affiche la base en ligne ; aucune carte perdue sur 129 fichiers de test ; version publique
+sig=7df06f6b39b46ccd8567c67b3a6d22bc8fa84fc678b100bde9d22b7761c1454fb4dfa058cf3fcf1e54028e49046019d0f3e936fd16f920ee5c21b350a084f707
