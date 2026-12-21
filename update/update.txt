@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=176
-file=Camel_motors_v176.exe
-size=63118848
-blake2b=d96734e653a6204d3b93e6ac551eaddbe4e7d6e07587e3861454d4bfd871a3d9a58d236620b86d28a878a79410f446aaf6473a1e0eb5cdeb03da7e8f646d3ca4
-notes=v176 : base DAMOS 6 412 logiciels (493 de plus, surtout Bosch EDC17) ; cartes Marelli / Delphi / Denso lues dans le bon ordre d'octets ; traduction francaise du nom de la carte au survol ; Outils > Nom du preparateur (VAG EDC15 / EDC16 / ME7) ; recherche du logiciel proche plus rapide et complete ; version publique
-sig=2eb9d602c4ca4db1077828c2da9b6461a57f3cefea77746c4a8bffcf27e82621750ac9990bb7328fe31474ed5dd37f269b863619d00bfdd36feb7fa3cc76a209
+version=177
+file=Camel_motors_v177.exe
+size=63294976
+blake2b=fa7f25c8fd2f9317ea80ca80b1afca37d1c9c8ec80b5aab3d12fdec1d8389362fa02ee010c5ce1529879a752f317795abe6ee141327cebb60ceea48bdb89f48f
+notes=v177 : les switches sont de nouveau regroupes tout en haut, en bleu, dans le dossier 00 - Switches ON/OFF, avec l'explication de 0 et 1 au survol ; l'alerte mappack ne s'affiche plus pour un simple switch manquant et compte bien les maps renommees ; zones Stage, identification EDC15C, pressions de rail en bar ; nouvelles maps et valeurs VAG EDC15P, EDC16, EDC17CP14 et PSA EDC15C2.
+sig=d9c8c8c84ffdc51f8024f7c77de2e7ba19a78fa7256a333d1899d1b58fd36c4a8ec06cce0003fbf7f115f92883b8e03a27b091a1ec48b7cec9440d5514f7a900
