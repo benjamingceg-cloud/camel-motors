@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=177
-file=Camel_motors_v177.exe
-size=63294976
-blake2b=fa7f25c8fd2f9317ea80ca80b1afca37d1c9c8ec80b5aab3d12fdec1d8389362fa02ee010c5ce1529879a752f317795abe6ee141327cebb60ceea48bdb89f48f
-notes=v177 : les switches sont de nouveau regroupes tout en haut, en bleu, dans le dossier 00 - Switches ON/OFF, avec l'explication de 0 et 1 au survol ; l'alerte mappack ne s'affiche plus pour un simple switch manquant et compte bien les maps renommees ; zones Stage, identification EDC15C, pressions de rail en bar ; nouvelles maps et valeurs VAG EDC15P, EDC16, EDC17CP14 et PSA EDC15C2.
-sig=d9c8c8c84ffdc51f8024f7c77de2e7ba19a78fa7256a333d1899d1b58fd36c4a8ec06cce0003fbf7f115f92883b8e03a27b091a1ec48b7cec9440d5514f7a900
+version=178
+file=Camel_motors_v178.exe
+size=63303680
+blake2b=a74a6522da32b4d0cce1d132f3f7022897e23741f615a051f2d9a717060a6621775ca48a402ef8a8760af6dfd1f99b909055b0bd9878d63daaf81de39e4997ca
+notes=v178 : Audi A6 3.0 V6 TDI (EDC16CP34) : les maps sont aux bonnes adresses, les maps mal placees ne sont plus affichees, plus de fausse alerte mappack sur les V6 common rail ; Golf 2.0 TDI EDC17CP14 : noms et dossiers clairs, VMAX, couples et switches ajoutes ; switches regroupes en haut en bleu avec l'explication de 0 et 1.
+sig=5a04a53d6c8094b5b4b7dbb057566c8c0b60985da534960c5935a821ed049040ae9e447fd6d7b9c016e1c2bf719a9bb94231729c7870a269aa453cb7d159200d
