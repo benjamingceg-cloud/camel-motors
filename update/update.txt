@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=178
-file=Camel_motors_v178.exe
-size=63303680
-blake2b=a74a6522da32b4d0cce1d132f3f7022897e23741f615a051f2d9a717060a6621775ca48a402ef8a8760af6dfd1f99b909055b0bd9878d63daaf81de39e4997ca
-notes=v178 : Audi A6 3.0 V6 TDI (EDC16CP34) : les maps sont aux bonnes adresses, les maps mal placees ne sont plus affichees, plus de fausse alerte mappack sur les V6 common rail ; Golf 2.0 TDI EDC17CP14 : noms et dossiers clairs, VMAX, couples et switches ajoutes ; switches regroupes en haut en bleu avec l'explication de 0 et 1.
-sig=5a04a53d6c8094b5b4b7dbb057566c8c0b60985da534960c5935a821ed049040ae9e447fd6d7b9c016e1c2bf719a9bb94231729c7870a269aa453cb7d159200d
+version=179
+file=Camel_motors_v179.exe
+size=63392768
+blake2b=0bd618a9ca401f522a28d32f839fd834927e9b9eb2e9ffc3b0729bedb6929fe1aedf753e8f13359a05b820c5cc084237143730c3293b2ae5b98adab8d9e79356
+notes=v179 : l'accueil affiche le nombre de logiciels avec zones Stage 1 et Stage 2 de la base ; VW / Seat 2.0 TDI lus en 512 Ko reconnus EDC16U34 et Mercedes CDI 1 Mo reconnus EDC15C a la creation du projet ; cartes EDC15 nommees et rangees (rail, turbo, fumee, demande conducteur, injection) ; nouveaux switches et cartes ajoutes par logiciel
+sig=777d08361edbf11127f5d982b3cf9b8f82e43f19415ba64863a6495a5c94b286e793bbdf28a7358e21273e127c59df8443f9f7c78eb349aab020ed9983e7e60a
