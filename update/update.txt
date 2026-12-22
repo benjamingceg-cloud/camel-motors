@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=179
-file=Camel_motors_v179.exe
-size=63392768
-blake2b=0bd618a9ca401f522a28d32f839fd834927e9b9eb2e9ffc3b0729bedb6929fe1aedf753e8f13359a05b820c5cc084237143730c3293b2ae5b98adab8d9e79356
-notes=v179 : l'accueil affiche le nombre de logiciels avec zones Stage 1 et Stage 2 de la base ; VW / Seat 2.0 TDI lus en 512 Ko reconnus EDC16U34 et Mercedes CDI 1 Mo reconnus EDC15C a la creation du projet ; cartes EDC15 nommees et rangees (rail, turbo, fumee, demande conducteur, injection) ; nouveaux switches et cartes ajoutes par logiciel
-sig=777d08361edbf11127f5d982b3cf9b8f82e43f19415ba64863a6495a5c94b286e793bbdf28a7358e21273e127c59df8443f9f7c78eb349aab020ed9983e7e60a
+version=180
+file=Camel_motors_v180.exe
+size=63719424
+blake2b=24506d95179751e67a148657a8358c42f1fe53fae2ea84599db18ab944588f1c609f345eecb6ee0cfa522bff80485443ed45fcc960075decd71ce7da5ca21965
+notes=v180 : base de Stages portee a 3 325 (104 nouveaux, surtout VW, BMW, Seat) ; nouvelles cartes et switches par logiciel (Golf / Seat EDC16U34, Golf EDC17CP14, BMW 320d et 530d EDC15C, VW EDC15VM, Audi A3 PPD, Mercedes C 200 CDI EDC16) ; BMW 3.0d EDC17CP : cartes retrouvees
+sig=7d8b4d25241789492f032d3a5beb728048799e75a45ad312fbe15bf038d2f08ca0b3b37662b200976daf6c39844e84cd97be3eb089a6342f61142905a9bf5900
