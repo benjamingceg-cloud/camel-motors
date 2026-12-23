@@ -1,7 +1,7 @@
 CAMEL-UPDATE 1
-version=180
-file=Camel_motors_v180.exe
-size=63719424
-blake2b=24506d95179751e67a148657a8358c42f1fe53fae2ea84599db18ab944588f1c609f345eecb6ee0cfa522bff80485443ed45fcc960075decd71ce7da5ca21965
-notes=v180 : base de Stages portee a 3 325 (104 nouveaux, surtout VW, BMW, Seat) ; nouvelles cartes et switches par logiciel (Golf / Seat EDC16U34, Golf EDC17CP14, BMW 320d et 530d EDC15C, VW EDC15VM, Audi A3 PPD, Mercedes C 200 CDI EDC16) ; BMW 3.0d EDC17CP : cartes retrouvees
-sig=7d8b4d25241789492f032d3a5beb728048799e75a45ad312fbe15bf038d2f08ca0b3b37662b200976daf6c39844e84cd97be3eb089a6342f61142905a9bf5900
+version=181
+file=Camel_motors_v181.exe
+size=65227264
+blake2b=dc54afe72444a25aae9aa76e43d0d2e1aa0a8af372829af5b1ff01544a521077370f29dd8555ec1811a536d922bd5083ac715c3ed3206970042eabad3b229615
+notes=v181 : Stage par-dessus un fichier deja modifie et retour origine (seules les cartes moteur sont reecrites) ; reconnaissance MG1/MD1, Siemens PPD1, EDC15P (affichage VCDS) ; HDi EDC15C : la pression de rail n'est plus confondue avec la N75, vraies cartes pour 307, Xsara, 607 ; BMW F20 et Peugeot 308 EDC17 : nouvelles cartes
+sig=33f66b281f001897dc605427163ec0354d5f542faafb5c1bd2cee9c2b9b8dbbf0f5b8ae257ea41e5e0d1f5ec8729aff33fd58c80cd4d31c2c22c9b0ec3f9a304
