@@ -1,7 +1,11 @@
 CAMEL-UPDATE 1
-version=181
-file=Camel_motors_v181.exe
-size=65227264
-blake2b=dc54afe72444a25aae9aa76e43d0d2e1aa0a8af372829af5b1ff01544a521077370f29dd8555ec1811a536d922bd5083ac715c3ed3206970042eabad3b229615
-notes=v181 : Stage par-dessus un fichier deja modifie et retour origine (seules les cartes moteur sont reecrites) ; reconnaissance MG1/MD1, Siemens PPD1, EDC15P (affichage VCDS) ; HDi EDC15C : la pression de rail n'est plus confondue avec la N75, vraies cartes pour 307, Xsara, 607 ; BMW F20 et Peugeot 308 EDC17 : nouvelles cartes
-sig=33f66b281f001897dc605427163ec0354d5f542faafb5c1bd2cee9c2b9b8dbbf0f5b8ae257ea41e5e0d1f5ec8729aff33fd58c80cd4d31c2c22c9b0ec3f9a304
+version=192
+file=Camel_motors_v192.exe
+size=64120832
+blake2b=6f192899d0f8e3eaea1c7d88903f23d866619ba1899c82157f766728239737b5e416bcede6b1acf71909f96bf050d83cee25d02032a4bc8f97d42ca00cc19372
+notes=ATTENTION, MED9 (Golf 5 GTI et proches) : la v181 plaçait des maps à de mauvaises adresses. Si tu as modifié un MED9 avec la v181, ne le flashe pas : repars du fichier d'origine.
+notes=WARNING, MED9 (Golf 5 GTI and similar): v181 put some maps at wrong addresses. If you edited a MED9 file with v181, do not flash it: start again from the original file.
+notes=Boîtes ZF 6HP de BMW, noms en français et en anglais, listes EDC17, EDC15 VAG : checksum contrôlé. Checksum 6HP : image complète de 1 Mo seulement, flash réel non essayé.
+notes=BMW ZF 6HP gearboxes, names in French and English, EDC17 lists, EDC15 VAG: checksum checked. 6HP checksum: full 1 MB image only, no real flash tried.
+notes=Définitions 6HP / 6HP definitions: airliner33, KamilFKH (e90post) ; github.com/bahnz, kmalinich, marchewka12.
+sig=ab088215104835431b3647a5315ac1928c734a6998cf6334c727b5cc32d0f2bb9ed3c3060ee2cbb481dfd72be7c61fe356949f5fd907937d99e206c5459edc09
